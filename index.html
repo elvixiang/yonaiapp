@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F5F1">
+<title>YO NAI · Operasional</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAMFBMVEX////+/v79/f38/Pz7+/vz8/PW1taysrJ0dHQ/Pz8QEBAEBAQDAwMCAgIBAQEAAAB6s/vsAAAD9ElEQVR42t2V729TVRjHv+futmxkWU+7gaYrtd1GSITgXdBE0MGCmEBiHI5hJPhiRg1mRLNgIiMx2aJ7wSBxaobKXkgiYHyhE/WFEbq0I9FkWbcWJ0bp3G1HFA3b7mGbadf74/FF29nb7S/gvLnJPZ/7Oc95nnOeC9wPgwEA+jjuRCJw728Gnf7r3Tpr+pQSL8aOE6VloPkCUdpxloiMj8psnnV6dKxdkcv1qXBnB43Pz8WynUpuKgc2LXi8zk+ajrLtta0n/97odWYnXR9TkaGmwjCW9zm/UsM9R3SDroYNPdvKiwwZvmX9JG08VeVrO5pduDJ8c15KZDLJIoVyfEJP94dj55yh2QwHHjfmLtuilNfppJrWrfZyPdbTEGxwfzqWzs1IuYexcyDinzE3XWxltT8b6tQjKfeCPWHVBwyicE9zdyIjA2C7jOzBYgO04W+FuasXrhlyASibIJbbhZwHrIdvNGrfV4FJQ/O5N0vcZsAvfT73mF/wlUUF7AAeAmdidTX/B5IAgQsUHIFSoBDMXg8AM8h0sRYghJ/dA6A8naL4WkAyUbf4YjMkV+O8FkdpsrX2gFyuq+ekfUq5YeZTLZdEUDXS+ErifceZSVwPJNcCvJNlgb4HPS+zEZWvsYSC6gO6qRHF7mbK1t6mFroUMUMx39Lp7auASBSAVXt1r4r5mn/eUUs+lbcQdSpsx6PyGSL6oT1ouzgAmHwCv0cEAHRxGv3OLAWU/ZzetuQTADTArb9XWoPmfsrUSE7Kjw8CsCdqh1QZ8gUCEszUgmLFhBZI2oFxx+sNP0bhHHS2bBp0vBQXwmZg8gAOCsd5WMe6x5uOvaFtTSbtTcARJiKNKFPXfy1d1x1aXgl+pRaWBG7GjGkwTHOi+jnNDoxG36SzDzzpA/cQuJum7GeS9K4ZzewSM5A5izh4dfj5w4q9Fm2eCWrgnpgErrHdroa2wwH7xZnloBSHipYbs4xL7s3653ZDnHtIahF3mQViw6HYXCEReQP7l3uGmAnBSIimL7HT5YvYDBJrEXNuti3JAOiDg5wKZcwDTPqDW4e0qs8gBcS9+s3gJQAQ8L9Wn7LoOfiENp1EqcHwDlxPd5ad37NBUFwwxkHMfmDcmUXcNntTz27bvd6U5IxpVhq2JUTtxds+3yWVc4uBMWvV9Serwy+xJgevDltgQQKVVtP/QspafKr3mclbQc5/YpJuFfdqQP6zO+j9Td6wdXnkTkztqk9+86u93SgdpvpF9tULiWXJebKPzHCh2xdCcXw9EW1/q8JQLwe9RFNqxv6/gPuIaaVl9Kt6p+KdnablFUE+SM9jQ7i5Z+mJxOhAZcUExqIfWrifxn+dvcHTR9njlgAAAABJRU5ErkJggg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F5F1; --surface:#FFFFFF; --ink:#141414; --ink2:#3A3835; --muted:#78736B; --line:#E4E1DA; --soft:#EFEDE7;
+  --ok:#2F7A55; --ok-bg:#E4F1E9; --warn:#9A6210; --warn-bg:#FAEFD9; --bad:#B0352D; --bad-bg:#F8E2DF;
+  --info:#3B5878; --info-bg:#E3EAF2; --radius:12px;
+  --font:'Jost',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-weight:500;margin:0}
+h1{font-size:22px;letter-spacing:.02em}
+h2{font-size:17px}
+h3{font-size:15px}
+small,.muted{color:var(--muted)}
+a{color:inherit}
+
+/* login */
+.login{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 20px 0;position:relative;overflow:hidden}
+.login-card{width:100%;max-width:340px;position:relative;z-index:1;padding-bottom:140px}
+.login-logo{display:block;width:120px;margin:0 auto 36px}
+.login form{display:grid;gap:14px}
+.mountains{position:absolute;left:0;right:0;bottom:0;width:100%;height:180px;pointer-events:none}
+
+/* form */
+label{display:grid;gap:6px;font-size:13px;color:var(--ink2);font-weight:500}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);outline:none;font-size:15px}
+input:focus,select:focus,textarea:focus{border-color:var(--ink)}
+input[type=number]{text-align:right}
+textarea{min-height:64px;resize:vertical}
+.form-msg{min-height:20px;font-size:13px;color:var(--bad)}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--surface);cursor:pointer;font-weight:500;white-space:nowrap}
+.btn:hover{border-color:var(--ink)}
+.btn.primary{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.primary:hover{background:#000}
+.btn.danger{color:var(--bad);border-color:#EBC7C2}
+.btn.ghost{background:transparent;border-color:transparent}
+.btn.sm{padding:6px 10px;font-size:13px;border-radius:8px}
+.btn.block{width:100%}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.link{background:none;border:0;padding:0;color:var(--ink2);text-decoration:underline;cursor:pointer;font-size:13px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface)}
+.seg button{border:0;background:transparent;padding:9px 14px;cursor:pointer}
+.seg button.on{background:var(--ink);color:#fff}
+
+/* shell */
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:12px;padding:10px 16px;background:rgba(246,245,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;margin-right:auto}
+.brand img{height:34px}
+.brand span{font-weight:300;letter-spacing:.32em;font-size:13px}
+.who{text-align:right;line-height:1.2}
+.who b{display:block;font-weight:500;font-size:14px}
+.who small{font-size:12px}
+.layout{display:block}
+#nav{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:57px;z-index:15;scrollbar-width:none}
+#nav::-webkit-scrollbar{display:none}
+#nav button{flex:none;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:14px}
+#nav button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+main{padding:18px 16px 80px;max-width:1080px;margin:0 auto}
+@media(min-width:900px){
+  .layout{display:grid;grid-template-columns:220px 1fr}
+  #nav{flex-direction:column;position:sticky;top:57px;height:calc(100vh - 57px);border-bottom:0;border-right:1px solid var(--line);padding:18px 12px}
+  #nav button{text-align:left;border-radius:10px;border-color:transparent;background:transparent}
+  #nav button.on{background:var(--ink)}
+  main{padding:26px 32px 80px;margin:0}
+}
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.page-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-bottom:14px}
+.card h2{margin-bottom:12px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row.end{justify-content:flex-end}
+.spacer{flex:1}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;cursor:pointer;text-align:left}
+.tile:hover{border-color:var(--ink)}
+.tile .n{font-size:30px;font-weight:300;line-height:1.1}
+.tile .l{font-size:13px;color:var(--muted)}
+.notice{border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:12px}
+.notice.warn{background:var(--warn-bg);color:var(--warn)}
+.notice.bad{background:var(--bad-bg);color:var(--bad)}
+.notice.info{background:var(--info-bg);color:var(--info)}
+.notice.ok{background:var(--ok-bg);color:var(--ok)}
+.notice ul{margin:6px 0 0;padding-left:18px}
+
+/* table */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:500;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;background:#FBFAF7;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right;white-space:nowrap}
+tr.click{cursor:pointer}
+tr.click:hover td{background:#FBFAF7}
+tr.sub td{background:#FBFAF7;font-size:13px}
+td input,td select{padding:7px 8px;font-size:14px;min-width:70px}
+td select{min-width:170px}
+td input[type=date]{min-width:140px}
+.grid>*{min-width:0}
+input[type=date]{min-width:0;-webkit-appearance:none;appearance:none;min-height:44px}
+@media(max-width:480px){.brand span{display:none}.who small{display:block;max-width:220px;margin-left:auto}}
+td input[type=number]{max-width:130px;min-width:90px}
+.empty{padding:22px;text-align:center;color:var(--muted)}
+.badge{display:inline-block;font-size:12px;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--ink2);white-space:nowrap}
+.badge.ok{background:var(--ok-bg);color:var(--ok)}
+.badge.warn{background:var(--warn-bg);color:var(--warn)}
+.badge.bad{background:var(--bad-bg);color:var(--bad)}
+.badge.info{background:var(--info-bg);color:var(--info)}
+.line{border:1px solid var(--line);border-radius:10px;padding:12px;margin-top:12px;background:#FCFBF8}
+.line-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.kv-c small{font-weight:400;color:var(--muted)}
+.alloc{font-size:12px;color:var(--muted);line-height:1.5}
+.alloc .bad{color:var(--bad)}
+.man{display:grid;gap:4px;margin-top:6px}
+.man div{display:flex;align-items:center;gap:6px;font-size:12px}
+.man input{width:90px;padding:5px 6px;font-size:13px}
+
+.loading{display:flex;align-items:center;gap:10px;padding:30px 4px;color:var(--muted)}
+.spin{width:16px;height:16px;border:2px solid var(--line);border-top-color:var(--ink);border-radius:50%;animation:sp .7s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:60;display:grid;gap:8px;width:min(92vw,420px)}
+.toast{padding:12px 14px;border-radius:10px;background:var(--ink);color:#fff;font-size:14px;box-shadow:0 6px 24px rgba(0,0,0,.15)}
+.toast.bad{background:var(--bad)}
+.toast.ok{background:var(--ok)}
+.modal-bg{position:fixed;inset:0;background:rgba(20,20,20,.35);z-index:50;display:flex;align-items:flex-end;justify-content:center;padding:0}
+.modal{background:var(--surface);width:100%;max-width:720px;max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;padding:18px}
+@media(min-width:700px){.modal-bg{align-items:center;padding:20px}.modal{border-radius:16px}}
+.modal h2{margin-bottom:12px}
+.modal .acts{display:flex;gap:8px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:14px;margin-bottom:12px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0}
+#printArea{display:none}
+@media print{
+  body>*:not(#printArea){display:none!important}
+  #printArea{display:block!important;font-family:var(--font);color:#000;padding:10mm}
+  #printArea table{font-size:12px}
+  #printArea th{background:none;color:#000}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<div id="toast"></div>
+<div id="modalRoot"></div>
+<div id="printArea"></div>
+<script>
+'use strict';
+// ===================================================================
+// YO NAI · Frontend (index.html). Baris 1 '<!DOCTYPE html>' = file GitHub.
+// ===================================================================
+const API_URL = '/api/yonai';
+const APP_VERSION = '1.0.0';
+const LOADING = '<div class="loading"><span class="spin"></span>Memuat…</div>';
+const LOGO_FULL = 'data:image/png;base64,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';
+const LOGO_MARK = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEYAAABUBAMAAADNHlwnAAAAMFBMVEUUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAaLVOxAAAAEHRSTlMB/dCMLE+wbwAAAAAAAAAAz5vw3gAABEBJREFUeNp1ls1vG0UYxn8zu2tb+dxpAQm3qI7EgVucBgQqJXYOPRRU1agIBAVaBOKIEjjwN3DjijiQ3jn4hsTJCAlFAomVEFUvVNtD0zRtk0Eoiev4g8N87CZez8X7jp995v18ZoOvetVq9dU7mLVcrVar723Cta6Y+mA+NbtvK6XUsxZSUkoptQZfKqWUOrUGgChPASx2AFhKgWiH9Q3zjlhpA8Hg/TtAVwNEBwCzunTb8vJgH5DcAjgA4CIAKWcchF4dCAjKwPClbUB0geBAkq3/DkHSbwLcB0rakN3IYYZrICCYs14vpUD4yNhuBY+RMGgZL6IU4DorAOKz5ZdrABIEIOeBaGc1AeQTFjTQaLtUNNrSQOGongJcIdLA1TbAbYAEAfiUAXvIeRC7+JwGjwOA38vewwNaKYy6xtypgDiUAIPYYT6EGLjpXgFG5iyEBcknoIA9986ChkWT09BuXYHIBQEY0tiYR5Z8A4ZgyQFqQGrN0rTNKaVpGGmHETFctbS92NW9b0/ILZkjlW1rNP3fAugErpkiGHYBKtDd9pgKVBzPkMlLntwQQN1bo0IMQMc/NYHmGCYEfOjUgaTwrMhbGmi6uIIS0AVEGTh0mHuF/vTzQQYAnXGfa7neWAGigrhi4Cf7nAKjAswvQK9lKq2B6QJMAPArQHgGoFWAOYqB4el3uPSRBsS3vp2iGdM+wGoyPqcn12/HrLOF9XpayxlRUlzTv3PPb06oey8jkhuTesNLHW9M7J+nr9iHc+2JGH4+HwPRjcS3S9EKr9X++THXUgBfA99MwFtMOOuU4LzO/303pwbCwxfbYwwyG69w0ikymyMxafpymME4ZpTHtPz2D3t1INjbawEzHrOuVAcYKKXUcwY5Y4Y1ZkKeY6BJqO2MFGJqmXDrQszAHNI0utiZxFMHUoIsYwHwx4WzWxAtvXAfon3+7UKcjioQ7uczOQ+lh8EchI+siK8mXl8NXSOBgVX+MIsuWIZBYndioE8f6Lvy1oDhXQiczzUgpgHESMOuM62RXq5im7x+loFjle0ANVIgtkGH+rhEmg2NBhInZJ/D6Hsg1ib2aAbELgrELiJ26hDNAPOpOct0YdkE1LSimNVAumQL14t13xN9q+LSGX1ez/qmOd6xDWC4pk0960CSqZ773SoBf+2B+NPIdmsz0/Vtw9NrWccDm4wk88f7fstab9lGyCXZ+cww9po9zO6U0fE77p4xOuPTmB6bZfNfI5vG5om7UjtD+9EzV6bOMC3zDYQtfvZex+cp2gLgcD8oA7XUOxnte56LLpIV67pL7yjzx14RU6Te5fBjgGlfE1kBwrmnD0pD4OYml5YvbyUAr7kvYj5RSqlm6UXWlVKngAVl1mk/g8EcUHpoO2+kzfcTwLnE+fMFwGXneq55nkkcT3kK87kXzlo+y/Pudz7PF9yDBHjeX12fGgj/AyhNHg3KUIo+AAAAAElFTkSuQmCC';
+const MOUNTAINS = '<svg class="mountains" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true">' +
+  '<path d="M0 120 L60 70 L95 95 L150 40 L210 100 L250 78 L300 110 L350 72 L400 100 L400 180 L0 180Z" fill="#E7E4DD"/>' +
+  '<path d="M0 150 L70 112 L120 135 L180 98 L240 140 L300 118 L360 145 L400 130 L400 180 L0 180Z" fill="#DCD8CF"/></svg>';
+
+// Tab baru: tambah di sini DAN di TAB_DEFS (code.gs).
+const NAV_DEFS = {
+  beranda: renderBeranda,
+  stok: renderStok,
+  kartu_stok: renderKartu,
+  so_harian: renderSoHarian,
+  sj_terima: renderSjTerima,
+  sj_kirim: renderSjKirim,
+  investigasi: renderInvestigasi,
+  terima_vendor: renderVendor,
+  produksi: renderProduksi,
+  stok_awal: renderStokAwal,
+  sistem: renderSistem
+};
+
+const S = { token: null, user: null, tabs: [], lokasiList: [], today: '', master: null, masterAt: 0, page: '', lokasiPilih: '', seq: 0 };
+
+// ------------------------------------------------------------- util
+function esc(s) {
+  return String(s === null || s === undefined ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function $(sel, root) { return (root || document).querySelector(sel); }
+function $$(sel, root) { return Array.from((root || document).querySelectorAll(sel)); }
+function num(v) { const n = Number(String(v === null || v === undefined ? '' : v).replace(',', '.')); return isFinite(n) ? n : 0; }
+function r3(n) { return Math.round(Number(n) * 1000) / 1000; }
+function fmtQ(n) {
+  if (n === null || n === undefined || n === '') return '–';
+  return Number(n).toLocaleString('id-ID', { maximumFractionDigits: 3 });
+}
+function fmtRp(n) {
+  if (n === null || n === undefined || n === '') return '–';
+  const v = Number(n);
+  return 'Rp ' + v.toLocaleString('id-ID', { maximumFractionDigits: Math.abs(v) < 1000 ? 2 : 0 });
+}
+const BULAN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+function fmtTgl(s) {
+  if (!s) return '–';
+  const p = String(s).slice(0, 10).split('-');
+  if (p.length !== 3) return esc(s);
+  return Number(p[2]) + ' ' + BULAN[Number(p[1]) - 1] + ' ' + p[0] + (String(s).length > 10 ? ' ' + String(s).slice(11, 16) : '');
+}
+function addDays(ymd, n) {
+  const p = ymd.split('-').map(Number);
+  return new Date(Date.UTC(p[0], p[1] - 1, p[2] + n)).toISOString().slice(0, 10);
+}
+function uid() {
+  if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+  return Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
+}
+function badge(text, kind) { return '<span class="badge ' + (kind || '') + '">' + esc(text) + '</span>'; }
+const STATUS = {
+  DIKIRIM: ['Dikirim', 'info'], SELESAI: ['Selesai', 'ok'], INVESTIGASI: ['Investigasi', 'warn'],
+  DIBATALKAN: ['Dibatalkan', ''], DITERIMA: ['Diterima', 'ok'], AKTIF: ['Tersimpan', 'ok']
+};
+function statusBadge(s) { const x = STATUS[s] || [s, '']; return badge(x[0], x[1]); }
+function expBadge(b) {
+  if (b.expired) return ' ' + badge('Kedaluwarsa', 'bad');
+  if (b.segera_exp) return ' ' + badge('Segera ED', 'warn');
+  return '';
+}
+const JENIS_LABEL = { BAHAN_BAKU: 'Bahan baku', KEMASAN: 'Kemasan', PRODUK_JADI: 'Produk jadi', NON_STOK: 'Non stok' };
+function emptyRow(cols, text) { return '<tr><td colspan="' + cols + '" class="empty">' + esc(text) + '</td></tr>'; }
+function errBox(msg) { return '<div class="notice bad">' + esc(msg) + '</div>'; }
+
+function toast(msg, kind) {
+  const el = document.createElement('div');
+  el.className = 'toast ' + (kind || '');
+  el.textContent = msg;
+  $('#toast').appendChild(el);
+  setTimeout(() => el.remove(), kind === 'bad' ? 6000 : 3500);
+}
+
+// Tombol simpan: tidak bisa diklik dua kali selama proses berjalan.
+async function busy(btn, fn) {
+  if (!btn || btn.disabled) return;
+  const label = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'Memproses…';
+  try { return await fn(); } finally { btn.disabled = false; btn.textContent = label; }
+}
+
+function modal(opt) {
+  const root = $('#modalRoot');
+  const bg = document.createElement('div');
+  bg.className = 'modal-bg';
+  bg.innerHTML = '<div class="modal" role="dialog" aria-modal="true"><h2>' + esc(opt.title || '') + '</h2><div class="m-body">' +
+    (opt.body || '') + '</div><div class="acts"></div></div>';
+  const close = () => bg.remove();
+  const acts = $('.acts', bg);
+  (opt.actions || [{ label: 'Tutup' }]).forEach((a) => {
+    const b = document.createElement('button');
+    b.className = 'btn ' + (a.kind || '');
+    b.textContent = a.label;
+    b.addEventListener('click', async () => {
+      if (a.onClick) { const keep = await busy(b, () => a.onClick(close, bg)); if (keep === false) return; }
+      close();
+    });
+    acts.appendChild(b);
+  });
+  bg.addEventListener('click', (e) => { if (e.target === bg && !opt.sticky) close(); });
+  root.appendChild(bg);
+  return { el: bg, close: close };
+}
+
+function confirmBox(title, body, okLabel, kind) {
+  return new Promise((resolve) => {
+    modal({
+      title: title, body: body, sticky: true,
+      actions: [
+        { label: 'Batal', onClick: () => { resolve(false); } },
+        { label: okLabel || 'Ya, lanjut', kind: kind || 'primary', onClick: () => { resolve(true); } }
+      ]
+    });
+  });
+}
+
+function promptBox(title, label, okLabel) {
+  return new Promise((resolve) => {
+    modal({
+      title: title, sticky: true,
+      body: '<label>' + esc(label) + '<textarea id="promptVal"></textarea></label><div class="form-msg" id="promptMsg"></div>',
+      actions: [
+        { label: 'Batal', onClick: () => resolve(null) },
+        {
+          label: okLabel || 'Simpan', kind: 'primary', onClick: (close, el) => {
+            const v = $('#promptVal', el).value.trim();
+            if (!v) { $('#promptMsg', el).textContent = 'Wajib diisi.'; return false; }
+            resolve(v);
+          }
+        }
+      ]
+    });
+  });
+}
+
+// ------------------------------------------------------------- API
+async function api(action, params, opt) {
+  const body = Object.assign({ action: action, token: S.token }, params || {});
+  if (opt && opt.write) body.reqId = opt.reqId || uid();
+  let res;
+  try {
+    const r = await fetch(API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(body) });
+    const txt = await r.text();
+    try { res = JSON.parse(txt); } catch (e) { throw new Error('BAD_JSON'); }
+  } catch (e) {
+    if (e.message === 'BAD_JSON') throw new Error('Server tidak merespons dengan benar. Coba lagi sebentar.');
+    throw new Error('Tidak bisa terhubung ke server. Cek internet lalu coba lagi.');
+  }
+  if (!res.ok) {
+    if (res.code === 'AUTH' && action !== 'login') forceLogout(res.error);
+    const err = new Error(res.error || 'Terjadi kesalahan.');
+    err.code = res.code;
+    throw err;
+  }
+  return res;
+}
+
+async function getMaster(force) {
+  if (!force && S.master && Date.now() - S.masterAt < 60000) return S.master;
+  S.master = await api('master');
+  S.masterAt = Date.now();
+  return S.master;
+}
+function itemOf(kode) { return ((S.master && S.master.items) || []).find((i) => i.kode === kode) || { kode: kode, nama: kode, satuan: '' }; }
+
+// ------------------------------------------------------------- login / shell
+function saveSession(res) {
+  S.token = res.token || S.token;
+  S.user = res.user; S.tabs = res.tabs; S.lokasiList = res.lokasiList; S.today = res.today;
+  try { localStorage.setItem('yonai_token', S.token); } catch (e) { /* abaikan */ }
+}
+
+function forceLogout(msg) {
+  S.token = null; S.user = null; S.master = null;
+  try { localStorage.removeItem('yonai_token'); } catch (e) { /* abaikan */ }
+  $('#modalRoot').innerHTML = '';
+  renderLogin(msg);
+}
+
+function renderLogin(msg) {
+  $('#app').innerHTML =
+    '<div class="login"><div class="login-card">' +
+    '<img class="login-logo" src="' + LOGO_FULL + '" alt="YO NAI">' +
+    '<form id="loginForm" autocomplete="on">' +
+    '<label>Username<input id="loginUser" name="username" autocapitalize="none" autocomplete="username" spellcheck="false"></label>' +
+    '<label>Password<input id="loginPass" name="password" type="password" autocomplete="current-password"></label>' +
+    '<div id="loginMsg" class="form-msg">' + esc(msg || '') + '</div>' +
+    '<button id="loginBtn" class="btn primary block" type="submit">Masuk</button>' +
+    '</form></div>' + MOUNTAINS + '</div>';
+  $('#loginForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const u = $('#loginUser').value.trim(), p = $('#loginPass').value;
+    if (!u || !p) { $('#loginMsg').textContent = 'Isi username dan password.'; return; }
+    busy($('#loginBtn'), async () => {
+      try {
+        const res = await api('login', { username: u, password: p });
+        saveSession(res);
+        renderShell();
+      } catch (err) { $('#loginMsg').textContent = err.message; }
+    });
+  });
+}
+
+function renderShell() {
+  const u = S.user;
+  $('#app').innerHTML =
+    '<header class="top"><div class="brand"><img src="' + LOGO_MARK + '" alt=""><span>YO NAI</span></div>' +
+    '<div class="who"><b>' + esc(u.nama) + '</b><small>' + esc(u.roleLabel) + ' · ' + esc(u.lokasiNama) + '</small></div>' +
+    '<button class="btn ghost sm" id="logoutBtn">Keluar</button></header>' +
+    '<div class="layout"><nav id="nav"></nav><main id="main"></main></div>';
+  $('#nav').innerHTML = S.tabs.filter((t) => NAV_DEFS[t.tab])
+    .map((t) => '<button data-tab="' + esc(t.tab) + '">' + esc(t.label) + '</button>').join('');
+  $('#nav').addEventListener('click', (e) => { const b = e.target.closest('button[data-tab]'); if (b) go(b.dataset.tab); });
+  $('#logoutBtn').addEventListener('click', async () => {
+    try { await api('logout'); } catch (e) { /* tetap keluar */ }
+    forceLogout('');
+  });
+  const h = (location.hash || '').replace('#', '');
+  go(h || 'beranda');
+}
+
+function go(tab) {
+  if (!S.tabs.some((t) => t.tab === tab && NAV_DEFS[t.tab])) tab = (S.tabs[0] || {}).tab;
+  if (!tab) { $('#main').innerHTML = errBox('Akun ini belum punya akses menu. Hubungi owner.'); return; }
+  S.page = tab;
+  const seq = ++S.seq;
+  $$('#nav button').forEach((b) => b.classList.toggle('on', b.dataset.tab === tab));
+  const activeBtn = $('#nav button.on');
+  if (activeBtn && activeBtn.scrollIntoView) activeBtn.scrollIntoView({ block: 'nearest', inline: 'center' });
+  try { history.replaceState(null, '', '#' + tab); } catch (e) { /* abaikan */ }
+  const main = $('#main');
+  main.innerHTML = LOADING;
+  Promise.resolve().then(() => NAV_DEFS[tab](main, seq)).catch((err) => {
+    if (seq === S.seq && S.token) main.innerHTML = errBox(err.message);
+  });
+}
+function alive(seq) { return seq === S.seq && !!S.token; }
+
+function head(title, sub, right) {
+  return '<div class="page-head"><div><h1>' + esc(title) + '</h1>' + (sub ? '<p>' + sub + '</p>' : '') + '</div>' +
+    (right ? '<div class="row">' + right + '</div>' : '') + '</div>';
+}
+
+// Owner bisa pilih lokasi; role lain terkunci ke lokasinya sendiri.
+function lokasiPilihan() {
+  if (!S.user.isOwner) return S.user.lokasi;
+  if (!S.lokasiPilih) S.lokasiPilih = (S.lokasiList.find((l) => l.tipe === 'CK') || S.lokasiList[0] || {}).kode || '';
+  return S.lokasiPilih;
+}
+function lokasiSelectHtml(filterTipe) {
+  if (!S.user.isOwner) return '';
+  const cur = lokasiPilihan();
+  return '<select id="lokSel" aria-label="Lokasi">' + S.lokasiList.filter((l) => !filterTipe || l.tipe === filterTipe)
+    .map((l) => '<option value="' + esc(l.kode) + '"' + (l.kode === cur ? ' selected' : '') + '>' + esc(l.nama) + '</option>').join('') + '</select>';
+}
+function bindLokasi(main, rerender) {
+  const s = $('#lokSel', main);
+  if (s) s.addEventListener('change', () => { S.lokasiPilih = s.value; rerender(); });
+}
+function namaLokasi(kode) { const l = S.lokasiList.find((x) => x.kode === kode) || ((S.master && S.master.lokasi) || []).find((x) => x.kode === kode); return l ? l.nama : kode; }
+
+// ------------------------------------------------------------- alokasi batch (FEFO)
+// Batch dari server sudah urut: kedaluwarsa paling dekat dulu, lalu yang masuk lebih dulu.
+function fefo(batches, qty, skipExpired) {
+  let need = r3(qty);
+  const out = [];
+  (batches || []).forEach((b) => {
+    if (need <= 0 || (skipExpired && b.expired)) return;
+    const take = r3(Math.min(b.qty, need));
+    out.push({ b: b, qty: take });
+    need = r3(need - take);
+  });
+  return { alloc: out, kurang: need > 0 ? need : 0 };
+}
+function allocText(res, satuan) {
+  if (!res.alloc.length && !res.kurang) return '';
+  return res.alloc.map((a) => esc(a.b.kode_batch) + (a.b.tgl_exp ? ' (ED ' + fmtTgl(a.b.tgl_exp) + ')' : '') + ': ' + fmtQ(a.qty))
+    .join('<br>') + (res.kurang ? '<br><span class="bad">Kurang ' + fmtQ(res.kurang) + ' ' + esc(satuan || '') + '</span>' : '');
+}
+// Satu baris barang + pilihan batch. line: {item, qty, manual, man:{batch_id:qty}}
+function batchCellHtml(line, batches, skipExpired, satuan) {
+  if (!line.item) return '';
+  if (!line.manual) {
+    const r = fefo(batches, num(line.qty), skipExpired);
+    return '<div class="alloc">' + (num(line.qty) > 0 ? allocText(r, satuan) : 'Otomatis: batch dengan ED terdekat') + '</div>' +
+      (batches && batches.length ? '<button type="button" class="link ln-manual">Ubah batch</button>' : '<div class="alloc"><span class="bad">Stok kosong</span></div>');
+  }
+  return '<div class="man">' + (batches || []).map((b) => {
+    const dis = skipExpired && b.expired;
+    return '<div><input type="number" step="any" min="0" class="ln-man" data-b="' + esc(b.batch_id) + '" value="' + esc(line.man[b.batch_id] || '') + '"' +
+      (dis ? ' disabled' : '') + '> <span>' + esc(b.kode_batch) + ' · sisa ' + fmtQ(b.qty) + (b.tgl_exp ? ' · ED ' + fmtTgl(b.tgl_exp) : '') + expBadge(b) + '</span></div>';
+  }).join('') + '</div><button type="button" class="link ln-manual">Otomatis lagi</button>';
+}
+function manualTotal(line) { return r3(Object.keys(line.man).reduce((s, k) => s + num(line.man[k]), 0)); }
+function linePayload(line) {
+  if (line.manual) {
+    return { item: line.item, alokasi: Object.keys(line.man).filter((k) => num(line.man[k]) > 0).map((k) => ({ batch_id: k, qty: num(line.man[k]) })) };
+  }
+  return { item: line.item, qty: num(line.qty) };
+}
+
+// ------------------------------------------------------------- Beranda
+async function renderBeranda(main, seq) {
+  const d = await api('beranda');
+  if (!alive(seq)) return;
+  const u = S.user;
+  let html = head('Halo, ' + u.nama.split(' ')[0], esc(u.roleLabel) + ' · ' + esc(u.lokasiNama) + ' · ' + fmtTgl(S.today));
+  if (d.warnings && d.warnings.length) {
+    html += '<div class="notice warn"><b>Data master perlu dicek</b><ul>' + d.warnings.slice(0, 12).map((w) => '<li>' + esc(w) + '</li>').join('') + '</ul></div>';
+  }
+  if (d.soHariIni === false && S.tabs.some((t) => t.tab === 'so_harian')) {
+    html += '<div class="notice info row"><span>SO harian hari ini belum diisi.</span><span class="spacer"></span><button class="btn sm" data-go="so_harian">Isi sekarang</button></div>';
+  }
+  html += '<div class="tiles">' + d.kartu.map((k) => '<button class="tile" data-go="' + esc(k.tab) + '"><div class="n">' + fmtQ(k.jumlah) +
+    '</div><div class="l">' + esc(k.label) + '</div></button>').join('') + '</div>';
+  html += '<div class="card"><h2>Kedaluwarsa dalam 3 hari</h2><div class="tbl-wrap"><table><thead><tr>' +
+    (u.isOwner ? '<th>Lokasi</th>' : '') + '<th>Barang</th><th>Batch</th><th>ED</th><th class="num">Sisa</th></tr></thead><tbody>' +
+    (d.exp.length ? d.exp.map((x) => '<tr>' + (u.isOwner ? '<td>' + esc(x.lokasiNama) + '</td>' : '') + '<td>' + esc(x.nama) + '</td><td>' +
+      esc(x.kode_batch) + '</td><td>' + fmtTgl(x.tgl_exp) + (x.expired ? ' ' + badge('Kedaluwarsa', 'bad') : '') + '</td><td class="num">' + fmtQ(x.qty) + '</td></tr>').join('')
+      : emptyRow(u.isOwner ? 5 : 4, 'Tidak ada batch yang mendekati kedaluwarsa.')) + '</tbody></table></div></div>';
+  main.innerHTML = html;
+  $$('[data-go]', main).forEach((b) => b.addEventListener('click', () => go(b.dataset.go)));
+}
+
+// ------------------------------------------------------------- Stok
+async function renderStok(main, seq) {
+  const lok = lokasiPilihan();
+  const d = await api('stok', { lokasi: lok });
+  if (!alive(seq)) return;
+  const harga = S.user.lihatHarga;
+  main.innerHTML = head('Stok', esc(d.lokasiNama) + (harga ? ' · Nilai modal ' + fmtRp(d.totalNilai) : ''), lokasiSelectHtml()) +
+    '<div class="row" style="margin-bottom:10px"><input id="cari" placeholder="Cari barang…" style="max-width:320px"></div>' +
+    '<div class="tbl-wrap"><table><thead><tr><th>Barang</th><th>Jenis</th><th class="num">Stok</th>' + (harga ? '<th class="num">Nilai modal</th>' : '') +
+    '</tr></thead><tbody id="stokBody"></tbody></table></div><p class="muted" style="font-size:13px">Klik baris untuk melihat batch.</p>';
+  const body = $('#stokBody', main);
+  const open = {};
+  const draw = () => {
+    const q = $('#cari', main).value.trim().toLowerCase();
+    const list = d.items.filter((i) => !q || i.nama.toLowerCase().includes(q) || i.item.toLowerCase().includes(q));
+    body.innerHTML = list.length ? list.map((i) => {
+      let r = '<tr class="click" data-item="' + esc(i.item) + '"><td>' + esc(i.nama) + (i.nonaktif ? ' ' + badge('nonaktif') : '') +
+        (i.expired ? ' ' + badge('Ada kedaluwarsa', 'bad') : i.segera_exp ? ' ' + badge('Segera ED', 'warn') : '') + '</td><td>' + esc(JENIS_LABEL[i.jenis] || i.jenis) +
+        '</td><td class="num">' + fmtQ(i.total) + ' ' + esc(i.satuan) + '</td>' + (harga ? '<td class="num">' + fmtRp(i.nilai) + '</td>' : '') + '</tr>';
+      if (open[i.item]) {
+        r += i.batches.map((b) => '<tr class="sub"><td colspan="2">Batch ' + esc(b.kode_batch) + (b.tgl_exp ? ' · ED ' + fmtTgl(b.tgl_exp) : '') + expBadge(b) +
+          (harga ? ' · modal ' + fmtRp(b.harga_modal) + '/' + esc(i.satuan) : '') + '</td><td class="num">' + fmtQ(b.qty) + '</td>' +
+          (harga ? '<td class="num">' + fmtRp(b.nilai) + '</td>' : '') + '</tr>').join('');
+      }
+      return r;
+    }).join('') : emptyRow(harga ? 4 : 3, 'Belum ada stok.');
+  };
+  draw();
+  $('#cari', main).addEventListener('input', draw);
+  body.addEventListener('click', (e) => { const tr = e.target.closest('tr[data-item]'); if (tr) { open[tr.dataset.item] = !open[tr.dataset.item]; draw(); } });
+  bindLokasi(main, () => go('stok'));
+}
+
+// ------------------------------------------------------------- Kartu stok
+async function renderKartu(main, seq) {
+  const m = await getMaster();
+  if (!alive(seq)) return;
+  const sampai = S.today, dari = addDays(S.today, -30);
+  main.innerHTML = head('Kartu stok', 'Riwayat keluar-masuk satu barang', lokasiSelectHtml()) +
+    '<div class="card grid g3"><label>Barang<select id="ksItem"><option value="">Pilih barang…</option>' +
+    m.items.filter((i) => i.jenis !== 'NON_STOK').map((i) => '<option value="' + esc(i.kode) + '">' + esc(i.nama) + '</option>').join('') + '</select></label>' +
+    '<label>Dari<input type="date" id="ksDari" value="' + dari + '"></label><label>Sampai<input type="date" id="ksSampai" value="' + sampai + '"></label>' +
+    '<div class="row end" style="align-self:end"><button class="btn primary" id="ksBtn">Tampilkan</button></div></div><div id="ksOut"></div>';
+  bindLokasi(main, () => go('kartu_stok'));
+  $('#ksBtn', main).addEventListener('click', () => busy($('#ksBtn', main), async () => {
+    const item = $('#ksItem', main).value;
+    if (!item) { toast('Pilih barang dulu.', 'bad'); return; }
+    const out = $('#ksOut', main);
+    out.innerHTML = LOADING;
+    try {
+      const d = await api('kartuStok', { lokasi: lokasiPilihan(), item: item, dari: $('#ksDari', main).value, sampai: $('#ksSampai', main).value });
+      const sat = esc(d.satuan);
+      out.innerHTML = '<div class="card"><h2>' + esc(d.nama) + '</h2><p class="muted">Saldo awal ' + fmtQ(d.saldoAwal) + ' ' + sat + ' · saldo akhir ' + fmtQ(d.saldoAkhir) + ' ' + sat + '</p>' +
+        '<h3 style="margin:12px 0 8px">Rekap per hari</h3><div class="tbl-wrap"><table><thead><tr><th>Tanggal</th><th class="num">Awal</th><th class="num">Masuk</th><th class="num">Keluar</th><th class="num">Akhir</th></tr></thead><tbody>' +
+        (d.rekap.length ? d.rekap.map((r) => '<tr><td>' + fmtTgl(r.tanggal) + '</td><td class="num">' + fmtQ(r.awal) + '</td><td class="num">' + fmtQ(r.masuk) + '</td><td class="num">' + fmtQ(r.keluar) + '</td><td class="num">' + fmtQ(r.akhir) + '</td></tr>').join('') : emptyRow(5, 'Tidak ada pergerakan.')) +
+        '</tbody></table></div><h3 style="margin:16px 0 8px">Detail</h3><div class="tbl-wrap"><table><thead><tr><th>Waktu</th><th>Jenis</th><th>Dokumen</th><th>Batch</th><th class="num">Qty</th><th class="num">Saldo</th><th>Oleh</th></tr></thead><tbody>' +
+        (d.detail.length ? d.detail.map((r) => '<tr><td>' + fmtTgl(r.tanggal) + '<br><small>' + esc(r.waktu.slice(11)) + '</small></td><td>' + esc(r.jenisLabel) + (r.catatan ? '<br><small>' + esc(r.catatan) + '</small>' : '') +
+          '</td><td>' + esc(r.ref_no) + '</td><td>' + esc(r.kode_batch) + '</td><td class="num">' + (r.qty > 0 ? '+' : '') + fmtQ(r.qty) + '</td><td class="num">' + fmtQ(r.saldo) + '</td><td>' + esc(r.username) + '</td></tr>').join('') : emptyRow(7, 'Tidak ada pergerakan.')) +
+        '</tbody></table></div>' + (d.terpotong ? '<p class="muted">Menampilkan 500 baris terakhir.</p>' : '') + '</div>';
+    } catch (err) { out.innerHTML = errBox(err.message); }
+  }));
+}
+
+// ------------------------------------------------------------- SO harian
+async function renderSoHarian(main, seq, tanggalPilih) {
+  const lok = lokasiPilihan();
+  const tanggal = tanggalPilih || S.today;
+  const kemarin = addDays(S.today, -1);
+  const [st, rk, ls] = await Promise.all([
+    api('stok', { lokasi: lok }), api('rekapHarian', { lokasi: lok, tanggal: tanggal }), api('soHarianList', { lokasi: lok, tanggal: tanggal })
+  ]);
+  if (!alive(seq)) return;
+  const items = st.items.filter((i) => i.total > 0);
+  main.innerHTML = head('SO harian', esc(st.lokasiNama) + ' · isi barang yang terpakai/terjual dan waste. Barang masuk tercatat otomatis.', lokasiSelectHtml()) +
+    '<div class="card"><div class="row" style="margin-bottom:12px"><div class="seg" id="tglSeg"><button data-t="' + S.today + '" class="' + (tanggal === S.today ? 'on' : '') + '">Hari ini</button>' +
+    '<button data-t="' + kemarin + '" class="' + (tanggal === kemarin ? 'on' : '') + '">Kemarin</button></div><span class="muted">' + fmtTgl(tanggal) + '</span><span class="spacer"></span>' +
+    '<input id="soCari" placeholder="Cari barang…" style="max-width:220px"></div>' +
+    '<div class="tbl-wrap"><table><thead><tr><th>Barang</th><th class="num">Sisa</th><th class="num">Terpakai / terjual</th><th class="num">Waste</th><th>Alasan waste</th></tr></thead><tbody id="soBody">' +
+    (items.length ? items.map((i) => '<tr data-item="' + esc(i.item) + '" data-nama="' + esc(i.nama.toLowerCase()) + '"><td>' + esc(i.nama) + (i.expired ? ' ' + badge('Ada kedaluwarsa', 'bad') : '') +
+      '<br><small>' + esc(i.satuan) + '</small></td><td class="num">' + fmtQ(i.total) + '</td><td class="num"><input type="number" step="any" min="0" class="so-pakai" inputmode="decimal"></td>' +
+      '<td class="num"><input type="number" step="any" min="0" class="so-waste" inputmode="decimal"></td><td><input class="so-cat" placeholder="contoh: tumpah, expired"></td></tr>').join('')
+      : emptyRow(5, 'Belum ada stok di lokasi ini.')) +
+    '</tbody></table></div><div class="row end" style="margin-top:12px"><button class="btn primary" id="soSimpan">Simpan pemakaian</button></div></div>' +
+    '<div class="card"><h2>Rekap ' + fmtTgl(tanggal) + '</h2><div class="tbl-wrap"><table><thead><tr><th>Barang</th><th class="num">Awal</th><th class="num">Masuk</th><th class="num">Keluar</th><th class="num">Akhir</th></tr></thead><tbody>' +
+    (rk.items.length ? rk.items.map((r) => '<tr><td>' + esc(r.nama) + ' <small>' + esc(r.satuan) + '</small></td><td class="num">' + fmtQ(r.awal) + '</td><td class="num">' + fmtQ(r.masuk) + '</td><td class="num">' + fmtQ(r.keluar) + '</td><td class="num"><b>' + fmtQ(r.akhir) + '</b></td></tr>').join('') : emptyRow(5, 'Belum ada data.')) +
+    '</tbody></table></div></div>' +
+    '<div class="card"><h2>Input tanggal ini</h2>' + (ls.list.length ? ls.list.map((h) => '<div style="border-top:1px solid var(--line);padding:10px 0"><div class="row"><b>' + esc(h.no) + '</b>' + statusBadge(h.status) +
+      '<small>' + esc(h.dibuat_oleh) + ' · ' + fmtTgl(h.dibuat_at) + '</small><span class="spacer"></span>' +
+      (ls.bolehBatal && h.status === 'AKTIF' ? '<button class="btn sm danger" data-batal="' + esc(h.no) + '">Batalkan input ini</button>' : '') + '</div>' +
+      (h.status === 'DIBATALKAN' ? '<small>Dibatalkan ' + esc(h.dibatalkan_oleh) + ': ' + esc(h.alasan_batal) + '</small>' : '') +
+      '<div class="alloc">' + h.baris.map((b) => esc(b.nama) + ' · ' + (b.jenis === 'WASTE' ? 'waste ' : 'pakai ') + fmtQ(b.qty) + ' ' + esc(b.satuan) + ' (batch ' + esc(b.kode_batch) + ')' + (b.catatan ? ' · ' + esc(b.catatan) : '')).join('<br>') + '</div></div>').join('')
+      : '<p class="muted">Belum ada input.</p>') + '</div>';
+
+  bindLokasi(main, () => go('so_harian'));
+  $$('#tglSeg button', main).forEach((b) => b.addEventListener('click', () => {
+    const s2 = ++S.seq; main.innerHTML = LOADING;
+    renderSoHarian(main, s2, b.dataset.t).catch((e) => { if (alive(s2)) main.innerHTML = errBox(e.message); });
+  }));
+  $('#soCari', main).addEventListener('input', (e) => {
+    const q = e.target.value.trim().toLowerCase();
+    $$('#soBody tr[data-item]', main).forEach((tr) => { tr.style.display = !q || tr.dataset.nama.includes(q) ? '' : 'none'; });
+  });
+  $('#soSimpan', main).addEventListener('click', () => busy($('#soSimpan', main), async () => {
+    const baris = [];
+    let salah = '';
+    $$('#soBody tr[data-item]', main).forEach((tr) => {
+      const it = items.find((i) => i.item === tr.dataset.item);
+      const p = $('.so-pakai', tr).value, w = $('.so-waste', tr).value, c = $('.so-cat', tr).value.trim();
+      if (p !== '' && num(p) > 0) baris.push({ item: it.item, qty: num(p), jenis: 'PAKAI', nama: it.nama, satuan: it.satuan });
+      if (w !== '' && num(w) > 0) baris.push({ item: it.item, qty: num(w), jenis: 'WASTE', catatan: c, nama: it.nama, satuan: it.satuan });
+      if (num(p) + num(w) > it.total + 0.0005) salah = it.nama + ': total melebihi sisa (' + fmtQ(it.total) + ').';
+    });
+    if (!baris.length) { toast('Isi minimal satu qty.', 'bad'); return; }
+    if (salah) { toast(salah, 'bad'); return; }
+    const okk = await confirmBox('Simpan pemakaian ' + fmtTgl(tanggal) + '?', '<div class="tbl-wrap"><table><tbody>' + baris.map((b) => '<tr><td>' + esc(b.nama) + '</td><td>' +
+      (b.jenis === 'WASTE' ? badge('Waste', 'warn') : badge('Terpakai')) + '</td><td class="num">' + fmtQ(b.qty) + ' ' + esc(b.satuan) + '</td></tr>').join('') + '</tbody></table></div><p class="muted">Stok langsung berkurang. Kalau salah, admin bisa membatalkan input ini.</p>', 'Simpan');
+    if (!okk) return;
+    try {
+      const r = await api('soHarianSimpan', { lokasi: lok, tanggal: tanggal, baris: baris.map((b) => ({ item: b.item, qty: b.qty, jenis: b.jenis, catatan: b.catatan || '' })) }, { write: true });
+      toast('Tersimpan: ' + r.no, 'ok');
+      const s2 = ++S.seq; renderSoHarian(main, s2, tanggal).catch((e) => { if (alive(s2)) main.innerHTML = errBox(e.message); });
+    } catch (err) { toast(err.message, 'bad'); }
+  }));
+  $$('[data-batal]', main).forEach((b) => b.addEventListener('click', async () => {
+    const alasan = await promptBox('Batalkan ' + b.dataset.batal + '?', 'Alasan batal (stok akan dikembalikan)', 'Batalkan input');
+    if (!alasan) return;
+    try {
+      await api('soHarianBatal', { no: b.dataset.batal, alasan: alasan }, { write: true });
+      toast('Input dibatalkan, stok dikembalikan.', 'ok');
+      const s2 = ++S.seq; renderSoHarian(main, s2, tanggal).catch((e) => { if (alive(s2)) main.innerHTML = errBox(e.message); });
+    } catch (err) { toast(err.message, 'bad'); }
+  }));
+}
+
+// ------------------------------------------------------------- Kirim ke outlet (surat jalan)
+async function renderSjKirim(main, seq) {
+  const [m, st, ls] = await Promise.all([getMaster(), api('stok', { lokasi: (S.lokasiList.find((l) => l.tipe === 'CK') || {}).kode || 'CK' }), api('sjList', { arah: 'keluar' })]);
+  if (!alive(seq)) return;
+  const outlets = m.lokasi.filter((l) => l.tipe === 'OUTLET');
+  const stokOf = {};
+  st.items.forEach((i) => { stokOf[i.item] = i; });
+  const pilihan = st.items.filter((i) => i.total > 0 && i.jenis !== 'NON_STOK');
+  const lines = [{ id: uid(), item: '', qty: '', manual: false, man: {} }];
+  const bolehBatal = S.user.isOwner || S.user.role === 'admin_ck';
+
+  main.innerHTML = head('Kirim ke outlet', 'Buat surat jalan dari CK. Stok CK berkurang saat dikirim; stok outlet bertambah setelah outlet mengecek.') +
+    '<div class="card"><div class="grid g2"><label>Outlet tujuan<select id="sjKe"><option value="">Pilih outlet…</option>' +
+    outlets.map((o) => '<option value="' + esc(o.kode) + '">' + esc(o.nama) + '</option>').join('') + '</select></label>' +
+    '<label>Catatan<input id="sjCat" placeholder="opsional"></label></div>' +
+    '<div class="tbl-wrap" style="margin-top:12px"><table><thead><tr><th>Barang</th><th class="num">Qty</th><th>Batch</th><th></th></tr></thead><tbody id="sjLines"></tbody></table></div>' +
+    '<div class="row" style="margin-top:10px"><button class="btn sm" id="sjAdd">+ Tambah barang</button><span class="spacer"></span><button class="btn primary" id="sjKirim">Kirim surat jalan</button></div></div>' +
+    '<div class="card"><h2>Surat jalan terakhir</h2><div class="tbl-wrap"><table><thead><tr><th>No</th><th>Tanggal</th><th>Tujuan</th><th>Status</th><th></th></tr></thead><tbody>' +
+    (ls.list.length ? ls.list.map((h) => '<tr><td>' + esc(h.no) + '</td><td>' + fmtTgl(h.tanggal) + '</td><td>' + esc(h.keNama) + '</td><td>' + statusBadge(h.status) + '</td><td class="num"><button class="btn sm" data-sj="' + esc(h.no) + '">Detail</button></td></tr>').join('')
+      : emptyRow(5, 'Belum ada surat jalan.')) + '</tbody></table></div></div>';
+
+  const tbody = $('#sjLines', main);
+  const skipExp = (item) => (stokOf[item] || {}).jenis === 'PRODUK_JADI';
+  const rowHtml = (l) => {
+    const it = stokOf[l.item];
+    return '<tr data-id="' + l.id + '"><td><select class="ln-item"><option value="">Pilih…</option>' + pilihan.map((i) => '<option value="' + esc(i.item) + '"' + (i.item === l.item ? ' selected' : '') + '>' +
+      esc(i.nama) + ' (sisa ' + fmtQ(i.total) + ' ' + esc(i.satuan) + ')</option>').join('') + '</select></td>' +
+      '<td class="num"><input type="number" step="any" min="0" class="ln-qty" value="' + esc(l.manual ? manualTotal(l) || '' : l.qty) + '"' + (l.manual ? ' disabled' : '') + '> <small>' + esc(it ? it.satuan : '') + '</small></td>' +
+      '<td class="ln-batch">' + batchCellHtml(l, it ? it.batches : [], skipExp(l.item), it ? it.satuan : '') + '</td>' +
+      '<td><button type="button" class="btn sm ghost ln-del" aria-label="Hapus">✕</button></td></tr>';
+  };
+  const draw = () => { tbody.innerHTML = lines.map(rowHtml).join(''); };
+  const lineOf = (el) => lines.find((l) => l.id === el.closest('tr').dataset.id);
+  draw();
+  tbody.addEventListener('change', (e) => {
+    if (e.target.classList.contains('ln-item')) { const l = lineOf(e.target); l.item = e.target.value; l.man = {}; l.manual = false; draw(); }
+  });
+  tbody.addEventListener('input', (e) => {
+    const l = lineOf(e.target);
+    if (e.target.classList.contains('ln-qty')) {
+      l.qty = e.target.value;
+      const it = stokOf[l.item];
+      e.target.closest('tr').querySelector('.ln-batch').innerHTML = batchCellHtml(l, it ? it.batches : [], skipExp(l.item), it ? it.satuan : '');
+    }
+    if (e.target.classList.contains('ln-man')) { l.man[e.target.dataset.b] = e.target.value; e.target.closest('tr').querySelector('.ln-qty').value = manualTotal(l) || ''; }
+  });
+  tbody.addEventListener('click', (e) => {
+    if (e.target.classList.contains('ln-manual')) { const l = lineOf(e.target); l.manual = !l.manual; l.man = {}; draw(); }
+    if (e.target.classList.contains('ln-del')) { const l = lineOf(e.target); lines.splice(lines.indexOf(l), 1); if (!lines.length) lines.push({ id: uid(), item: '', qty: '', manual: false, man: {} }); draw(); }
+  });
+  $('#sjAdd', main).addEventListener('click', () => { lines.push({ id: uid(), item: '', qty: '', manual: false, man: {} }); draw(); });
+  $('#sjKirim', main).addEventListener('click', () => busy($('#sjKirim', main), async () => {
+    const ke = $('#sjKe', main).value;
+    if (!ke) { toast('Pilih outlet tujuan.', 'bad'); return; }
+    const isi = lines.filter((l) => l.item && (l.manual ? manualTotal(l) > 0 : num(l.qty) > 0));
+    if (!isi.length) { toast('Isi barang dan qty.', 'bad'); return; }
+    const kurang = isi.find((l) => !l.manual && fefo((stokOf[l.item] || {}).batches, num(l.qty), skipExp(l.item)).kurang > 0);
+    if (kurang) { toast('Stok ' + stokOf[kurang.item].nama + ' tidak cukup.', 'bad'); return; }
+    const okk = await confirmBox('Kirim ke ' + namaLokasi(ke) + '?', '<div class="tbl-wrap"><table><tbody>' + isi.map((l) => '<tr><td>' + esc(stokOf[l.item].nama) + '</td><td class="num">' +
+      fmtQ(l.manual ? manualTotal(l) : l.qty) + ' ' + esc(stokOf[l.item].satuan) + '</td></tr>').join('') + '</tbody></table></div><p class="muted">Stok CK langsung berkurang.</p>', 'Kirim');
+    if (!okk) return;
+    try {
+      const r = await api('sjKirim', { ke: ke, catatan: $('#sjCat', main).value, baris: isi.map(linePayload) }, { write: true });
+      toast('Surat jalan ' + r.no + ' terkirim.', 'ok');
+      go('sj_kirim');
+      setTimeout(() => showSj(r.no, bolehBatal), 50);
+    } catch (err) { toast(err.message, 'bad'); }
+  }));
+  $$('[data-sj]', main).forEach((b) => b.addEventListener('click', () => showSj(b.dataset.sj, bolehBatal)));
+}
+
+function sjTable(d, kolomTerima) {
+  return '<div class="tbl-wrap"><table><thead><tr><th>Barang</th><th>Batch</th><th class="num">Kirim</th>' + (kolomTerima ? '<th class="num">Diterima</th><th class="num">Final</th><th>Status</th>' : '') +
+    '</tr></thead><tbody>' + d.baris.map((b) => '<tr><td>' + esc(b.nama) + '</td><td>' + esc(b.kode_batch) + (b.tgl_exp ? '<br><small>ED ' + fmtTgl(b.tgl_exp) + '</small>' : '') + '</td><td class="num">' +
+      fmtQ(b.qty_kirim) + ' ' + esc(b.satuan) + '</td>' + (kolomTerima ? '<td class="num">' + fmtQ(b.qty_terima) + '</td><td class="num">' + fmtQ(b.qty_final) + '</td><td>' + statusBadge(b.status) +
+      (b.catatan_terima ? '<br><small>Outlet: ' + esc(b.catatan_terima) + '</small>' : '') + (b.catatan_final ? '<br><small>Keputusan: ' + esc(b.catatan_final) + '</small>' : '') +
+      (b.nilai_selisih ? '<br><small>Nilai selisih ' + fmtRp(b.nilai_selisih) + '</small>' : '') + '</td>' : '') + '</tr>').join('') + '</tbody></table></div>';
+}
+
+function printSj(d) {
+  $('#printArea').innerHTML = '<h2>Surat Jalan ' + esc(d.no) + '</h2><p>Tanggal ' + fmtTgl(d.tanggal) + '<br>Dari: ' + esc(d.dariNama) + '<br>Ke: ' + esc(d.keNama) +
+    (d.catatan ? '<br>Catatan: ' + esc(d.catatan) : '') + '</p>' + sjTable(d, false) +
+    '<table style="margin-top:40px"><tr><td>Dikirim oleh<br><br><br>(' + esc(d.dikirim_oleh) + ')</td><td>Diterima oleh<br><br><br>(..............................)</td></tr></table>';
+  window.print();
+}
+
+async function showSj(no, bolehBatal) {
+  const m = modal({ title: 'Surat jalan ' + no, body: LOADING });
+  try {
+    const d = await api('sjDetail', { no: no });
+    const body = $('.m-body', m.el);
+    body.innerHTML = '<dl class="kv"><dt>Tanggal</dt><dd>' + fmtTgl(d.tanggal) + '</dd><dt>Tujuan</dt><dd>' + esc(d.keNama) + '</dd><dt>Status</dt><dd>' + statusBadge(d.status) + '</dd>' +
+      '<dt>Dikirim</dt><dd>' + esc(d.dikirim_oleh) + ' · ' + fmtTgl(d.dikirim_at) + '</dd>' + (d.diterima_oleh ? '<dt>Diterima</dt><dd>' + esc(d.diterima_oleh) + ' · ' + fmtTgl(d.diterima_at) + '</dd>' : '') +
+      (d.alasan_batal ? '<dt>Batal</dt><dd>' + esc(d.dibatalkan_oleh) + ': ' + esc(d.alasan_batal) + '</dd>' : '') + (d.catatan ? '<dt>Catatan</dt><dd>' + esc(d.catatan) + '</dd>' : '') + '</dl>' +
+      sjTable(d, d.status !== 'DIKIRIM') +
+      '<div class="row" style="margin-top:12px"><button class="btn sm" id="sjPrint">Cetak</button><span class="spacer"></span>' +
+      (bolehBatal && d.status === 'DIKIRIM' ? '<button class="btn sm danger" id="sjBatal">Batalkan kiriman</button>' : '') + '</div>';
+    $('#sjPrint', body).addEventListener('click', () => printSj(d));
+    const bb = $('#sjBatal', body);
+    if (bb) bb.addEventListener('click', async () => {
+      const alasan = await promptBox('Batalkan ' + no + '?', 'Alasan batal (barang kembali ke stok CK)', 'Batalkan kiriman');
+      if (!alasan) return;
+      try {
+        await api('sjBatal', { no: no, alasan: alasan }, { write: true });
+        toast('Kiriman dibatalkan, stok CK dikembalikan.', 'ok');
+        m.close();
+        go('sj_kirim');
+      } catch (err) { toast(err.message, 'bad'); }
+    });
+  } catch (err) { $('.m-body', m.el).innerHTML = errBox(err.message); }
+}
+
+// ------------------------------------------------------------- Terima barang (outlet)
+async function renderSjTerima(main, seq) {
+  const params = { arah: 'masuk' };
+  if (S.user.isOwner) params.lokasi = lokasiPilihan();
+  const ls = await api('sjList', params);
+  if (!alive(seq)) return;
+  const tunggu = ls.list.filter((h) => h.status === 'DIKIRIM');
+  const lain = ls.list.filter((h) => h.status !== 'DIKIRIM');
+  main.innerHTML = head('Terima barang', 'Cek barang dari CK, isi jumlah yang benar-benar diterima.', lokasiSelectHtml('OUTLET')) +
+    '<div class="card"><h2>Menunggu dicek</h2>' + (tunggu.length ? tunggu.map((h) => '<div class="row" style="border-top:1px solid var(--line);padding:10px 0"><div><b>' + esc(h.no) + '</b><br><small>' +
+      fmtTgl(h.dikirim_at) + ' · ' + h.jumlahBaris + ' baris · dari ' + esc(h.dikirim_oleh) + '</small></div><span class="spacer"></span><button class="btn primary sm" data-cek="' + esc(h.no) + '">Cek barang</button></div>').join('')
+      : '<p class="muted">Tidak ada kiriman yang menunggu.</p>') + '</div>' +
+    '<div class="card"><h2>Riwayat</h2><div class="tbl-wrap"><table><thead><tr><th>No</th><th>Tanggal</th><th>Status</th><th></th></tr></thead><tbody>' +
+    (lain.length ? lain.map((h) => '<tr><td>' + esc(h.no) + '</td><td>' + fmtTgl(h.tanggal) + '</td><td>' + statusBadge(h.status) + '</td><td class="num"><button class="btn sm" data-sj="' + esc(h.no) + '">Detail</button></td></tr>').join('')
+      : emptyRow(4, 'Belum ada riwayat.')) + '</tbody></table></div></div>';
+  bindLokasi(main, () => go('sj_terima'));
+  $$('[data-sj]', main).forEach((b) => b.addEventListener('click', () => showSj(b.dataset.sj, false)));
+  $$('[data-cek]', main).forEach((b) => b.addEventListener('click', () => cekSj(b.dataset.cek)));
+}
+
+async function cekSj(no) {
+  const m = modal({ title: 'Cek barang ' + no, body: LOADING, actions: [] });
+  try {
+    const d = await api('sjDetail', { no: no });
+    const body = $('.m-body', m.el);
+    body.innerHTML = '<p class="muted">Isi jumlah yang benar-benar diterima. Kalau kurang, tulis catatannya; CK akan menyelidiki selisihnya.</p>' +
+      '<div class="tbl-wrap"><table><thead><tr><th>Barang</th><th class="num">Dikirim</th><th class="num">Diterima</th><th>Catatan</th></tr></thead><tbody>' +
+      d.baris.map((b) => '<tr data-b="' + b.baris + '"><td>' + esc(b.nama) + '<br><small>Batch ' + esc(b.kode_batch) + (b.tgl_exp ? ' · ED ' + fmtTgl(b.tgl_exp) : '') + '</small></td><td class="num">' +
+        fmtQ(b.qty_kirim) + ' ' + esc(b.satuan) + '</td><td class="num"><input type="number" step="any" min="0" class="tr-q" value="' + b.qty_kirim + '" data-max="' + b.qty_kirim + '"></td><td><input class="tr-c" placeholder="jika kurang"></td></tr>').join('') +
+      '</tbody></table></div><div class="form-msg" id="trMsg"></div><div class="acts"><button class="btn" id="trBatal">Tutup</button><button class="btn primary" id="trOk">Konfirmasi terima</button></div>';
+    $('#trBatal', body).addEventListener('click', m.close);
+    $('#trOk', body).addEventListener('click', () => busy($('#trOk', body), async () => {
+      const baris = [];
+      let msg = '';
+      let selisih = 0;
+      $$('tr[data-b]', body).forEach((tr) => {
+        const q = $('.tr-q', tr).value, c = $('.tr-c', tr).value.trim(), max = num($('.tr-q', tr).dataset.max);
+        if (q === '' || num(q) < 0) msg = 'Isi semua qty diterima (boleh 0).';
+        else if (num(q) > max) msg = 'Qty diterima tidak boleh lebih dari qty kirim.';
+        else if (num(q) < max) { selisih++; if (!c) msg = 'Tulis catatan untuk barang yang kurang.'; }
+        baris.push({ baris: Number(tr.dataset.b), qty_terima: num(q), catatan: c });
+      });
+      if (msg) { $('#trMsg', body).textContent = msg; return; }
+      if (selisih && !(await confirmBox('Ada ' + selisih + ' barang kurang', 'Barang yang sesuai langsung masuk stok. Barang yang kurang masuk sesuai jumlah diterima, selisihnya diselidiki CK.', 'Konfirmasi'))) return;
+      try {
+        const r = await api('sjTerima', { no: no, baris: baris }, { write: true });
+        toast(r.status === 'SELESAI' ? 'Barang diterima, stok bertambah.' : 'Diterima. Selisih sedang diselidiki CK.', 'ok');
+        m.close();
+        go('sj_terima');
+      } catch (err) { $('#trMsg', body).textContent = err.message; }
+    }));
+  } catch (err) { $('.m-body', m.el).innerHTML = errBox(err.message) + '<div class="acts"><button class="btn" onclick="this.closest(\'.modal-bg\').remove()">Tutup</button></div>'; }
+}
+
+// ------------------------------------------------------------- Investigasi selisih
+async function renderInvestigasi(main, seq) {
+  const d = await api('investigasiList');
+  if (!alive(seq)) return;
+  const harga = S.user.lihatHarga;
+  main.innerHTML = head('Investigasi selisih', 'Tetapkan qty final untuk barang yang jumlah terimanya berbeda. Stok outlet disesuaikan ke qty final.') +
+    (d.list.length ? d.list.map((x, i) => '<div class="card" data-i="' + i + '"><div class="row"><b>' + esc(x.nama) + '</b><small>' + esc(x.no) + ' · ' + esc(x.keNama) + ' · ' + fmtTgl(x.tanggal) + '</small></div>' +
+      '<dl class="kv" style="margin-top:8px"><dt>Batch</dt><dd>' + esc(x.kode_batch) + '</dd><dt>Dikirim</dt><dd>' + fmtQ(x.qty_kirim) + ' ' + esc(x.satuan) + ' (' + esc(x.dikirim_oleh) + ')</dd><dt>Diterima</dt><dd>' +
+      fmtQ(x.qty_terima) + ' ' + esc(x.satuan) + ' (' + esc(x.diterima_oleh) + ')</dd><dt>Catatan outlet</dt><dd>' + esc(x.catatan_terima || '–') + '</dd>' +
+      (harga && x.nilai_selisih !== undefined ? '<dt>Nilai selisih</dt><dd>' + fmtRp(x.nilai_selisih) + '</dd>' : '') + '</dl>' +
+      '<div class="grid g3"><label>Qty final<input type="number" step="any" min="0" class="iv-q" value="' + x.qty_terima + '"></label><label style="grid-column:span 2">Catatan keputusan<input class="iv-c" placeholder="wajib"></label></div>' +
+      '<div class="row end" style="margin-top:10px"><button class="btn primary sm iv-ok">Putuskan</button></div></div>').join('')
+      : '<div class="card"><p class="muted">Tidak ada selisih yang perlu diputuskan.</p></div>');
+  $$('.iv-ok', main).forEach((b) => b.addEventListener('click', () => busy(b, async () => {
+    const card = b.closest('.card');
+    const x = d.list[Number(card.dataset.i)];
+    const q = $('.iv-q', card).value, c = $('.iv-c', card).value.trim();
+    if (q === '' || !c) { toast('Isi qty final dan catatan.', 'bad'); return; }
+    try {
+      await api('investigasiPutus', { no: x.no, baris: x.baris, qty_final: num(q), catatan: c }, { write: true });
+      toast('Selisih diputuskan.', 'ok');
+      go('investigasi');
+    } catch (err) { toast(err.message, 'bad'); }
+  })));
+}
+
+// ------------------------------------------------------------- Barang dari vendor
+async function renderVendor(main, seq) {
+  const [m, ls] = await Promise.all([getMaster(), api('vendorTerimaList')]);
+  if (!alive(seq)) return;
+  const harga = S.user.lihatHarga;
+  const items = m.items.filter((i) => i.jenis === 'BAHAN_BAKU' || i.jenis === 'KEMASAN');
+  const blank = () => ({ item: '', per: 'PACK', qty: '', harga: '', kode_batch: '', tgl_exp: '' });
+  const lines = [blank()];
+  const kemarin = addDays(S.today, -1);
+  main.innerHTML = head('Barang dari vendor', 'Catat barang datang ke CK. Setiap baris jadi batch baru dengan harganya sendiri.') +
+    '<div class="card"><div class="grid g3"><label>Vendor<select id="vVendor"><option value="">Pilih vendor…</option>' + (m.vendors || []).map((v) => '<option value="' + esc(v.kode) + '">' + esc(v.nama) + '</option>').join('') +
+    '</select></label><label>No. surat jalan vendor<input id="vSj"></label><label>Tanggal datang<select id="vTgl"><option value="' + S.today + '">Hari ini</option><option value="' + kemarin + '">Kemarin</option></select></label></div>' +
+    '<div id="vLines"></div>' +
+    '<div class="row" style="margin-top:10px"><button class="btn sm" id="vAdd">+ Tambah barang</button><span class="spacer"></span><label style="display:flex;gap:8px;align-items:center;font-weight:400">Catatan<input id="vCat" style="width:200px"></label>' +
+    '<button class="btn primary" id="vSimpan">Simpan penerimaan</button></div>' +
+    (harga ? '' : '<p class="muted" style="font-size:13px">Harga diketik dari nota. Setelah disimpan, harga hanya bisa dilihat admin CK dan owner.</p>') + '</div>' +
+    '<div class="card"><h2>Penerimaan terakhir</h2>' + (ls.list.length ? ls.list.map((h) => '<div style="border-top:1px solid var(--line);padding:10px 0"><div class="row"><b>' + esc(h.no) + '</b><small>' + fmtTgl(h.tanggal) + ' · ' +
+      esc(h.vendorNama) + ' · SJ ' + esc(h.sj_vendor) + ' · ' + esc(h.dibuat_oleh) + '</small></div><div class="alloc">' + h.baris.map((b) => esc(b.nama) + ' ' + fmtQ(b.qty) + ' ' + esc(itemOf(b.item).satuan) + ' · batch ' + esc(b.kode_batch) +
+      (b.tgl_exp ? ' · ED ' + fmtTgl(b.tgl_exp) : '') + (b.harga_modal !== undefined ? ' · ' + fmtRp(b.harga_modal) + '/' + esc(itemOf(b.item).satuan) : '')).join('<br>') + '</div></div>').join('') : '<p class="muted">Belum ada penerimaan.</p>') + '</div>';
+
+  const tbody = $('#vLines', main);
+  const konversi = (l) => {
+    const it = itemOf(l.item);
+    if (!l.item || l.per !== 'PACK' || !(it.isi > 0) || !num(l.qty)) return '';
+    return '<small>= ' + fmtQ(num(l.qty) * it.isi) + ' ' + esc(it.satuan) + (num(l.harga) ? ' · ' + fmtRp(num(l.harga) / it.isi) + '/' + esc(it.satuan) : '') + '</small>';
+  };
+  const rowHtml = (l, i) => {
+    const it = itemOf(l.item);
+    const bisaPack = it.isi > 0;
+    if (l.item && !bisaPack) l.per = 'UNIT';
+    return '<div class="line" data-i="' + i + '"><div class="line-head"><b>Barang ' + (i + 1) + '</b><button type="button" class="btn sm ghost v-del" aria-label="Hapus">✕</button></div><div class="grid g3">' +
+      '<label>Barang<select data-f="item"><option value="">Pilih…</option>' + items.map((x) => '<option value="' + esc(x.kode) + '"' + (x.kode === l.item ? ' selected' : '') + '>' + esc(x.nama) + '</option>').join('') + '</select></label>' +
+      '<label>Input per<select data-f="per"' + (l.item ? '' : ' disabled') + '>' + (bisaPack ? '<option value="PACK"' + (l.per === 'PACK' ? ' selected' : '') + '>pack (isi ' + fmtQ(it.isi) + ' ' + esc(it.satuan) + ')</option>' : '') +
+      '<option value="UNIT"' + (l.per === 'UNIT' ? ' selected' : '') + '>' + esc(it.satuan || 'satuan') + '</option></select></label>' +
+      '<label>Qty<input type="number" step="any" min="0" inputmode="decimal" data-f="qty" value="' + esc(l.qty) + '"><span class="kv-c">' + konversi(l) + '</span></label>' +
+      '<label>Harga per ' + (l.per === 'PACK' ? 'pack' : esc(it.satuan || 'satuan')) + '<input type="number" step="any" min="0" inputmode="decimal" data-f="harga" value="' + esc(l.harga) + '" placeholder="sesuai nota"></label>' +
+      '<label>Kode batch<input data-f="kode_batch" value="' + esc(l.kode_batch) + '" placeholder="dari label (opsional)"></label>' +
+      '<label>Kedaluwarsa<input type="date" data-f="tgl_exp" value="' + esc(l.tgl_exp) + '"></label></div></div>';
+  };
+  const draw = () => { tbody.innerHTML = lines.map(rowHtml).join(''); };
+  draw();
+  const onField = (e) => {
+    const f = e.target.dataset.f;
+    if (!f) return;
+    const i = Number(e.target.closest('.line').dataset.i);
+    if (f === 'item' && lines[i].item !== e.target.value) lines[i].per = itemOf(e.target.value).isi > 1 ? 'PACK' : 'UNIT';
+    lines[i][f] = e.target.value;
+    if (f === 'item' || f === 'per') { draw(); return; }
+    const c = $('.kv-c', e.target.closest('.line'));
+    if (c) c.innerHTML = konversi(lines[i]);
+  };
+  tbody.addEventListener('input', onField);
+  tbody.addEventListener('change', (e) => { if (e.target.tagName === 'SELECT') onField(e); });
+  tbody.addEventListener('click', (e) => {
+    if (!e.target.classList.contains('v-del')) return;
+    lines.splice(Number(e.target.closest('.line').dataset.i), 1);
+    if (!lines.length) lines.push(blank());
+    draw();
+  });
+  $('#vAdd', main).addEventListener('click', () => { lines.push(blank()); draw(); });
+  $('#vSimpan', main).addEventListener('click', () => busy($('#vSimpan', main), async () => {
+    const vendor = $('#vVendor', main).value, sj = $('#vSj', main).value.trim();
+    if (!vendor || !sj) { toast('Pilih vendor dan isi nomor surat jalan vendor.', 'bad'); return; }
+    const isi = lines.filter((l) => l.item);
+    if (!isi.length) { toast('Isi minimal satu barang.', 'bad'); return; }
+    const salah = isi.find((l) => !(num(l.qty) > 0) || l.harga === '' || num(l.harga) < 0);
+    if (salah) { toast(itemOf(salah.item).nama + ': isi qty dan harga.', 'bad'); return; }
+    const okk = await confirmBox('Simpan penerimaan?', '<div class="tbl-wrap"><table><tbody>' + isi.map((l) => {
+      const it = itemOf(l.item);
+      const q = l.per === 'PACK' ? num(l.qty) * it.isi : num(l.qty);
+      return '<tr><td>' + esc(it.nama) + '</td><td class="num">' + fmtQ(q) + ' ' + esc(it.satuan) + '</td></tr>';
+    }).join('') + '</tbody></table></div>', 'Simpan');
+    if (!okk) return;
+    try {
+      const r = await api('vendorTerimaSimpan', {
+        vendor: vendor, sj_vendor: sj, tanggal: $('#vTgl', main).value, catatan: $('#vCat', main).value,
+        baris: isi.map((l) => ({ item: l.item, per: l.per, qty: num(l.qty), harga: num(l.harga), kode_batch: l.kode_batch, tgl_exp: l.tgl_exp }))
+      }, { write: true });
+      toast('Tersimpan: ' + r.no, 'ok');
+      go('terima_vendor');
+    } catch (err) { toast(err.message, 'bad'); }
+  }));
+}
+
+// ------------------------------------------------------------- Produksi
+async function renderProduksi(main, seq) {
+  const ck = (S.lokasiList.find((l) => l.tipe === 'CK') || {}).kode || 'CK';
+  const [m, st, ls] = await Promise.all([getMaster(), api('stok', { lokasi: ck }), api('produksiList')]);
+  if (!alive(seq)) return;
+  const harga = S.user.lihatHarga;
+  const stokOf = {};
+  st.items.forEach((i) => { stokOf[i.item] = i; });
+  const resep = m.resep || [];
+  const kemarin = addDays(S.today, -1);
+  let lines = [];
+  main.innerHTML = head('Produksi', 'Catat hasil produksi. Bahan dipotong per batch; modal yoghurt dihitung dari batch bahan yang terpakai.') +
+    '<div class="card"><div class="grid g3"><label>Resep<select id="pResep"><option value="">Pilih resep…</option>' + resep.map((r) => '<option value="' + esc(r.kode) + '">' + esc(r.nama) + '</option>').join('') + '</select></label>' +
+    '<label>Jumlah jadi<input type="number" step="any" min="0" id="pQty"></label><label>Tanggal produksi<select id="pTgl"><option value="' + S.today + '">Hari ini</option><option value="' + kemarin + '">Kemarin</option></select></label>' +
+    '<label>Kedaluwarsa<input type="date" id="pExp"></label><label>Kode batch<input id="pKode" placeholder="kosong = nomor produksi"></label><label>Catatan<input id="pCat"></label></div>' +
+    '<div id="pBahan" style="margin-top:12px"></div><div class="row end" style="margin-top:12px"><button class="btn primary" id="pSimpan">Simpan produksi</button></div></div>' +
+    '<div class="card"><h2>Produksi terakhir</h2><div class="tbl-wrap"><table><thead><tr><th>No</th><th>Tanggal</th><th>Produk</th><th class="num">Jadi</th><th>Batch</th>' + (harga ? '<th class="num">Modal/unit</th>' : '') + '<th></th></tr></thead><tbody>' +
+    (ls.list.length ? ls.list.map((p) => '<tr><td>' + esc(p.no) + '</td><td>' + fmtTgl(p.tanggal) + '</td><td>' + esc(p.produkNama) + '</td><td class="num">' + fmtQ(p.qty_jadi) + ' ' + esc(p.satuan) + '</td><td>' + esc(p.kode_batch) +
+      '<br><small>ED ' + fmtTgl(p.tgl_exp) + '</small></td>' + (harga ? '<td class="num">' + fmtRp(p.harga_modal) + '</td>' : '') + '<td class="num"><button class="btn sm" data-prd="' + esc(p.no) + '">Detail</button></td></tr>').join('')
+      : emptyRow(harga ? 7 : 6, 'Belum ada produksi.')) + '</tbody></table></div></div>';
+
+  const wrap = $('#pBahan', main);
+  const draw = () => {
+    if (!lines.length) { wrap.innerHTML = '<p class="muted">Pilih resep untuk melihat kebutuhan bahan.</p>'; return; }
+    wrap.innerHTML = '<div class="tbl-wrap"><table><thead><tr><th>Bahan</th><th class="num">Resep</th><th class="num">Dipakai</th><th>Batch</th></tr></thead><tbody>' + lines.map((l) => {
+      const it = stokOf[l.item] || itemOf(l.item);
+      if (l.nonStok) return '<tr><td>' + esc(itemOf(l.item).nama) + '</td><td class="num">' + fmtQ(l.usulan) + ' ' + esc(itemOf(l.item).satuan) + '</td><td colspan="2" class="muted">Tidak dilacak stok</td></tr>';
+      return '<tr data-id="' + l.id + '"><td>' + esc(itemOf(l.item).nama) + '<br><small>sisa ' + fmtQ(stokOf[l.item] ? stokOf[l.item].total : 0) + ' ' + esc(itemOf(l.item).satuan) + '</small></td><td class="num">' + fmtQ(l.usulan) +
+        '</td><td class="num"><input type="number" step="any" min="0" class="ln-qty" value="' + esc(l.manual ? manualTotal(l) || '' : l.qty) + '"' + (l.manual ? ' disabled' : '') + '></td><td class="ln-batch">' +
+        batchCellHtml(l, it.batches || [], false, itemOf(l.item).satuan) + '</td></tr>';
+    }).join('') + '</tbody></table></div>';
+  };
+  const hitung = () => {
+    const r = resep.find((x) => x.kode === $('#pResep', main).value);
+    if (!r) { lines = []; draw(); return; }
+    const q = num($('#pQty', main).value);
+    const f = q > 0 ? q / r.hasil : 0;
+    lines = r.bahan.map((b) => ({ id: uid(), item: b.item, nonStok: !!b.nonStok, usulan: r3(b.qty * f), qty: r3(b.qty * f) || '', manual: false, man: {} }));
+    draw();
+  };
+  const isiExp = () => {
+    const r = resep.find((x) => x.kode === $('#pResep', main).value);
+    const umur = r ? itemOf(r.produk).umur : 0;
+    if (umur > 0 && !$('#pExp', main).dataset.manual) $('#pExp', main).value = addDays($('#pTgl', main).value, umur);
+  };
+  draw();
+  $('#pResep', main).addEventListener('change', () => {
+    const r = resep.find((x) => x.kode === $('#pResep', main).value);
+    if (r) $('#pQty', main).value = r.hasil;
+    hitung(); isiExp();
+  });
+  $('#pQty', main).addEventListener('input', hitung);
+  $('#pTgl', main).addEventListener('change', isiExp);
+  $('#pExp', main).addEventListener('input', (e) => { e.target.dataset.manual = '1'; });
+  const lineOf = (el) => lines.find((l) => l.id === el.closest('tr').dataset.id);
+  wrap.addEventListener('input', (e) => {
+    const l = lineOf(e.target);
+    if (!l) return;
+    if (e.target.classList.contains('ln-qty')) {
+      l.qty = e.target.value;
+      e.target.closest('tr').querySelector('.ln-batch').innerHTML = batchCellHtml(l, (stokOf[l.item] || {}).batches || [], false, itemOf(l.item).satuan);
+    }
+    if (e.target.classList.contains('ln-man')) { l.man[e.target.dataset.b] = e.target.value; e.target.closest('tr').querySelector('.ln-qty').value = manualTotal(l) || ''; }
+  });
+  wrap.addEventListener('click', (e) => {
+    if (e.target.classList.contains('ln-manual')) { const l = lineOf(e.target); l.manual = !l.manual; l.man = {}; draw(); }
+  });
+  $('#pSimpan', main).addEventListener('click', () => busy($('#pSimpan', main), async () => {
+    const r = resep.find((x) => x.kode === $('#pResep', main).value);
+    const q = num($('#pQty', main).value);
+    if (!r || !(q > 0)) { toast('Pilih resep dan isi jumlah jadi.', 'bad'); return; }
+    if (!$('#pExp', main).value) { toast('Isi tanggal kedaluwarsa.', 'bad'); return; }
+    const pakai = lines.filter((l) => !l.nonStok && (l.manual ? manualTotal(l) > 0 : num(l.qty) > 0));
+    if (!pakai.length) { toast('Isi qty bahan yang dipakai.', 'bad'); return; }
+    const kurang = pakai.find((l) => !l.manual && fefo((stokOf[l.item] || {}).batches, num(l.qty), false).kurang > 0);
+    if (kurang) { toast('Stok ' + itemOf(kurang.item).nama + ' tidak cukup.', 'bad'); return; }
+    const okk = await confirmBox('Simpan produksi ' + r.nama + '?', '<p>' + fmtQ(q) + ' ' + esc(itemOf(r.produk).satuan) + ', ED ' + fmtTgl($('#pExp', main).value) + '.</p><p class="muted">Stok bahan langsung berkurang dan batch produk baru terbentuk.</p>', 'Simpan');
+    if (!okk) return;
+    try {
+      const res = await api('produksiSimpan', {
+        resep: r.kode, qty_jadi: q, tanggal: $('#pTgl', main).value, tgl_exp: $('#pExp', main).value, kode_batch: $('#pKode', main).value.trim(),
+        catatan: $('#pCat', main).value, bahan: pakai.map(linePayload)
+      }, { write: true });
+      toast('Produksi ' + res.no + ' tersimpan' + (res.harga_modal !== undefined ? ', modal ' + fmtRp(res.harga_modal) + '/' + itemOf(r.produk).satuan : '') + '.', 'ok');
+      go('produksi');
+    } catch (err) { toast(err.message, 'bad'); }
+  }));
+  $$('[data-prd]', main).forEach((b) => b.addEventListener('click', () => showProduksi(b.dataset.prd)));
+}
+
+async function showProduksi(no) {
+  const m = modal({ title: 'Produksi ' + no, body: LOADING });
+  try {
+    const d = await api('produksiDetail', { no: no });
+    const harga = d.harga_modal !== undefined;
+    $('.m-body', m.el).innerHTML = '<dl class="kv"><dt>Produk</dt><dd>' + esc(d.produkNama) + ' · ' + fmtQ(d.qty_jadi) + ' ' + esc(d.satuan) + '</dd><dt>Tanggal</dt><dd>' + fmtTgl(d.tanggal) + '</dd><dt>Batch</dt><dd>' +
+      esc(d.kode_batch) + ' · ED ' + fmtTgl(d.tgl_exp) + '</dd><dt>Oleh</dt><dd>' + esc(d.dibuat_oleh) + '</dd>' + (harga ? '<dt>Modal</dt><dd><b>' + fmtRp(d.harga_modal) + '</b> per ' + esc(d.satuan) + ' (total bahan ' + fmtRp(d.nilai_bahan) + ')</dd>' : '') + '</dl>' +
+      '<div class="tbl-wrap"><table><thead><tr><th>Bahan</th><th>Batch</th><th class="num">Resep</th><th class="num">Dipakai</th>' + (harga ? '<th class="num">Modal/unit</th><th class="num">Nilai</th>' : '') + '</tr></thead><tbody>' +
+      d.bahan.map((b) => '<tr><td>' + esc(b.nama) + '</td><td>' + esc(b.kode_batch) + '</td><td class="num">' + fmtQ(b.qty_resep) + '</td><td class="num">' + fmtQ(b.qty) + ' ' + esc(b.satuan) + '</td>' +
+        (harga ? '<td class="num">' + fmtRp(b.harga_modal) + '</td><td class="num">' + fmtRp(b.nilai) + '</td>' : '') + '</tr>').join('') + '</tbody></table></div>' +
+      (harga && d.riwayat_harga ? '<h3 style="margin:14px 0 6px">Riwayat modal ' + esc(d.produkNama) + '</h3><div class="alloc">Batch sebelumnya: ' +
+        (d.riwayat_harga.sebelum ? esc(d.riwayat_harga.sebelum.kode_batch) + ' (' + fmtTgl(d.riwayat_harga.sebelum.tgl_masuk) + ') ' + fmtRp(d.riwayat_harga.sebelum.harga_modal) : '–') + '<br>Batch sesudahnya: ' +
+        (d.riwayat_harga.sesudah ? esc(d.riwayat_harga.sesudah.kode_batch) + ' (' + fmtTgl(d.riwayat_harga.sesudah.tgl_masuk) + ') ' + fmtRp(d.riwayat_harga.sesudah.harga_modal) : '–') + '</div>' : '');
+  } catch (err) { $('.m-body', m.el).innerHTML = errBox(err.message); }
+}
+
+// ------------------------------------------------------------- Stok awal
+async function renderStokAwal(main, seq) {
+  const [m, ls] = await Promise.all([getMaster(), api('stokAwalList')]);
+  if (!alive(seq)) return;
+  const items = m.items.filter((i) => i.jenis !== 'NON_STOK');
+  const blank = () => ({ item: '', qty: '', harga: '', kode_batch: '', tgl_exp: '' });
+  const lines = [blank()];
+  main.innerHTML = head('Stok awal', 'Untuk stok yang sudah ada sebelum app dipakai, atau saat outlet baru dibuka. Setiap baris jadi batch.', lokasiSelectHtml()) +
+    '<div class="card"><div id="saLines"></div>' +
+    '<div class="row" style="margin-top:10px"><button class="btn sm" id="saAdd">+ Tambah barang</button><span class="spacer"></span><button class="btn primary" id="saSimpan">Simpan stok awal</button></div></div>' +
+    '<div class="card"><h2>Riwayat stok awal</h2>' + (ls.list.length ? ls.list.map((h) => '<div style="border-top:1px solid var(--line);padding:10px 0"><b>' + esc(h.no) + '</b> <small>' + fmtTgl(h.tanggal) + ' · ' + esc(h.lokasiNama) + ' · ' +
+      esc(h.dibuat_oleh) + '</small><div class="alloc">' + h.baris.map((b) => esc(b.nama) + ' ' + fmtQ(b.qty) + ' · batch ' + esc(b.kode_batch) + (b.harga_modal !== undefined ? ' · ' + fmtRp(b.harga_modal) : '')).join('<br>') + '</div></div>').join('')
+      : '<p class="muted">Belum ada.</p>') + '</div>';
+  const tbody = $('#saLines', main);
+  const draw = () => {
+    tbody.innerHTML = lines.map((l, i) => {
+      const it = itemOf(l.item);
+      return '<div class="line" data-i="' + i + '"><div class="line-head"><b>Barang ' + (i + 1) + '</b><button type="button" class="btn sm ghost sa-del" aria-label="Hapus">✕</button></div><div class="grid g3">' +
+        '<label>Barang<select data-f="item"><option value="">Pilih…</option>' + items.map((x) => '<option value="' + esc(x.kode) + '"' + (x.kode === l.item ? ' selected' : '') + '>' + esc(x.nama) + '</option>').join('') + '</select></label>' +
+        '<label>Qty' + (it.satuan ? ' (' + esc(it.satuan) + ')' : '') + '<input type="number" step="any" min="0" data-f="qty" value="' + esc(l.qty) + '"></label>' +
+        '<label>Modal per ' + esc(it.satuan || 'satuan') + ' (Rp)<input type="number" step="any" min="0" data-f="harga" value="' + esc(l.harga) + '"></label>' +
+        '<label>Kode batch<input data-f="kode_batch" value="' + esc(l.kode_batch) + '" placeholder="opsional"></label><label>Kedaluwarsa<input type="date" data-f="tgl_exp" value="' + esc(l.tgl_exp) + '"></label></div></div>';
+    }).join('');
+  };
+  draw();
+  tbody.addEventListener('input', (e) => { const f = e.target.dataset.f; if (f) lines[Number(e.target.closest('.line').dataset.i)][f] = e.target.value; });
+  tbody.addEventListener('change', (e) => { if (e.target.dataset.f === 'item') { lines[Number(e.target.closest('.line').dataset.i)].item = e.target.value; draw(); } });
+  tbody.addEventListener('click', (e) => {
+    if (!e.target.classList.contains('sa-del')) return;
+    lines.splice(Number(e.target.closest('.line').dataset.i), 1);
+    if (!lines.length) lines.push(blank());
+    draw();
+  });
+  $('#saAdd', main).addEventListener('click', () => { lines.push(blank()); draw(); });
+  bindLokasi(main, () => go('stok_awal'));
+  $('#saSimpan', main).addEventListener('click', () => busy($('#saSimpan', main), async () => {
+    const isi = lines.filter((l) => l.item);
+    if (!isi.length) { toast('Isi minimal satu barang.', 'bad'); return; }
+    if (isi.some((l) => !(num(l.qty) > 0) || l.harga === '')) { toast('Isi qty dan modal per satuan di setiap baris.', 'bad'); return; }
+    const lok = lokasiPilihan();
+    if (!(await confirmBox('Simpan stok awal di ' + namaLokasi(lok) + '?', '<p>' + isi.length + ' barang akan masuk stok sebagai batch baru.</p>', 'Simpan'))) return;
+    try {
+      const r = await api('stokAwalSimpan', { lokasi: lok, baris: isi.map((l) => ({ item: l.item, qty: num(l.qty), harga: num(l.harga), kode_batch: l.kode_batch, tgl_exp: l.tgl_exp })) }, { write: true });
+      toast('Tersimpan: ' + r.no, 'ok');
+      go('stok_awal');
+    } catch (err) { toast(err.message, 'bad'); }
+  }));
+}
+
+// ------------------------------------------------------------- Sistem (owner)
+async function renderSistem(main, seq) {
+  const m = await getMaster(true);
+  if (!alive(seq)) return;
+  main.innerHTML = head('Sistem', 'Versi frontend ' + APP_VERSION) +
+    (m.warnings && m.warnings.length ? '<div class="notice warn"><b>Data master perlu dicek</b><ul>' + m.warnings.map((w) => '<li>' + esc(w) + '</li>').join('') + '</ul></div>' : '<div class="notice ok">Data master tidak ada masalah.</div>') +
+    '<div class="card"><h2>Cek konsistensi stok</h2><p class="muted">Menghitung ulang saldo dari seluruh riwayat stok lalu membandingkannya dengan saldo yang tersimpan. Tidak mengubah data.</p>' +
+    '<button class="btn primary" id="cekBtn">Cek sekarang</button><div id="cekOut" style="margin-top:12px"></div></div>' +
+    '<div class="card"><h2>Hak akses menu</h2><p class="muted">Diatur di sheet TAB_ACCESS (centang per role). Perubahan berlaku paling lama 1 menit. Backend tetap mengecek role untuk setiap aksi.</p></div>';
+  $('#cekBtn', main).addEventListener('click', () => busy($('#cekBtn', main), async () => {
+    const out = $('#cekOut', main);
+    try {
+      const d = await api('cekKonsistensi');
+      out.innerHTML = d.cocok ? '<div class="notice ok">Cocok. ' + fmtQ(d.barisLedger) + ' baris riwayat dicek (' + fmtTgl(d.waktu) + ').</div>'
+        : '<div class="notice bad">Ada ' + d.beda.length + ' perbedaan' + (d.minus ? ' dan ' + d.minus + ' saldo minus' : '') + '. Jalankan perbaikiSaldoDariLedger() di editor Apps Script.</div>' +
+          '<div class="tbl-wrap"><table><thead><tr><th>Lokasi</th><th>Barang</th><th>Batch</th><th class="num">Ledger</th><th class="num">Saldo</th></tr></thead><tbody>' +
+          d.beda.map((x) => '<tr><td>' + esc(x.lokasi) + '</td><td>' + esc(x.nama) + '</td><td>' + esc(x.kode_batch) + '</td><td class="num">' + fmtQ(x.ledger) + '</td><td class="num">' + fmtQ(x.saldo) + '</td></tr>').join('') + '</tbody></table></div>';
+    } catch (err) { out.innerHTML = errBox(err.message); }
+  }));
+}
+
+// ------------------------------------------------------------- start
+(async function start() {
+  let t = null;
+  try { t = localStorage.getItem('yonai_token'); } catch (e) { /* abaikan */ }
+  if (!t) { renderLogin(''); return; }
+  S.token = t;
+  $('#app').innerHTML = LOADING;
+  try {
+    const me = await api('me');
+    saveSession(me);
+    renderShell();
+  } catch (err) {
+    if (S.token) forceLogout(err.code === 'AUTH' ? '' : err.message);
+  }
+})();
+</script>
+</body>
+</html>
