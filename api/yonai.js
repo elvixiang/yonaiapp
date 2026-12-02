@@ -1,6 +1,6 @@
 // Proxy Vercel: meneruskan request dari index.html ke Apps Script.
 // Ganti GAS_URL dengan URL Web App dari Apps Script (Deploy > Manage deployments > Web app URL, akhiran /exec).
-const GAS_URL = 'PASTE_URL_WEB_APP_APPS_SCRIPT_DI_SINI';
+const GAS_URL = 'https://script.google.com/macros/s/AKfycbx4OTP6zHZB2DoSrvqWiesSJm0KMa0f_Wt96k-2lHTBCGvB3d_1pry7eANU6JATJQCn/exec';
 
 module.exports = async (req, res) => {
   res.setHeader('Cache-Control', 'no-store');
