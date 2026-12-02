@@ -8,7 +8,8 @@
 <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABABAMAAABYR2ztAAAAMFBMVEX////+/v79/f38/Pz7+/vz8/PW1taysrJ0dHQ/Pz8QEBAEBAQDAwMCAgIBAQEAAAB6s/vsAAAD9ElEQVR42t2V729TVRjHv+futmxkWU+7gaYrtd1GSITgXdBE0MGCmEBiHI5hJPhiRg1mRLNgIiMx2aJ7wSBxaobKXkgiYHyhE/WFEbq0I9FkWbcWJ0bp3G1HFA3b7mGbadf74/FF29nb7S/gvLnJPZ/7Oc95nnOeC9wPgwEA+jjuRCJw728Gnf7r3Tpr+pQSL8aOE6VloPkCUdpxloiMj8psnnV6dKxdkcv1qXBnB43Pz8WynUpuKgc2LXi8zk+ajrLtta0n/97odWYnXR9TkaGmwjCW9zm/UsM9R3SDroYNPdvKiwwZvmX9JG08VeVrO5pduDJ8c15KZDLJIoVyfEJP94dj55yh2QwHHjfmLtuilNfppJrWrfZyPdbTEGxwfzqWzs1IuYexcyDinzE3XWxltT8b6tQjKfeCPWHVBwyicE9zdyIjA2C7jOzBYgO04W+FuasXrhlyASibIJbbhZwHrIdvNGrfV4FJQ/O5N0vcZsAvfT73mF/wlUUF7AAeAmdidTX/B5IAgQsUHIFSoBDMXg8AM8h0sRYghJ/dA6A8naL4WkAyUbf4YjMkV+O8FkdpsrX2gFyuq+ekfUq5YeZTLZdEUDXS+ErifceZSVwPJNcCvJNlgb4HPS+zEZWvsYSC6gO6qRHF7mbK1t6mFroUMUMx39Lp7auASBSAVXt1r4r5mn/eUUs+lbcQdSpsx6PyGSL6oT1ouzgAmHwCv0cEAHRxGv3OLAWU/ZzetuQTADTArb9XWoPmfsrUSE7Kjw8CsCdqh1QZ8gUCEszUgmLFhBZI2oFxx+sNP0bhHHS2bBp0vBQXwmZg8gAOCsd5WMe6x5uOvaFtTSbtTcARJiKNKFPXfy1d1x1aXgl+pRaWBG7GjGkwTHOi+jnNDoxG36SzDzzpA/cQuJum7GeS9K4ZzewSM5A5izh4dfj5w4q9Fm2eCWrgnpgErrHdroa2wwH7xZnloBSHipYbs4xL7s3653ZDnHtIahF3mQViw6HYXCEReQP7l3uGmAnBSIimL7HT5YvYDBJrEXNuti3JAOiDg5wKZcwDTPqDW4e0qs8gBcS9+s3gJQAQ8L9Wn7LoOfiENp1EqcHwDlxPd5ad37NBUFwwxkHMfmDcmUXcNntTz27bvd6U5IxpVhq2JUTtxds+3yWVc4uBMWvV9Serwy+xJgevDltgQQKVVtP/QspafKr3mclbQc5/YpJuFfdqQP6zO+j9Td6wdXnkTkztqk9+86u93SgdpvpF9tULiWXJebKPzHCh2xdCcXw9EW1/q8JQLwe9RFNqxv6/gPuIaaVl9Kt6p+KdnablFUE+SM9jQ7i5Z+mJxOhAZcUExqIfWrifxn+dvcHTR9njlgAAAABJRU5ErkJggg==">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&display=swap"></noscript>
 <style>
 :root{
   --bg:#F6F5F1; --surface:#FFFFFF; --ink:#141414; --ink2:#3A3835; --muted:#78736B; --line:#E4E1DA; --soft:#EFEDE7;
@@ -164,7 +165,7 @@ td input[type=number]{max-width:130px;min-width:90px}
 // YO NAI · Frontend (index.html). Baris 1 '<!DOCTYPE html>' = file GitHub.
 // ===================================================================
 const API_URL = '/api/yonai';
-const APP_VERSION = '1.0.0';
+const APP_VERSION = '1.1.0';
 const LOADING = '<div class="loading"><span class="spin"></span>Memuat…</div>';
 const LOGO_FULL = 'data:image/png;base64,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';
 const LOGO_MARK = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEYAAABUBAMAAADNHlwnAAAAMFBMVEUUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAaLVOxAAAAEHRSTlMB/dCMLE+wbwAAAAAAAAAAz5vw3gAABEBJREFUeNp1ls1vG0UYxn8zu2tb+dxpAQm3qI7EgVucBgQqJXYOPRRU1agIBAVaBOKIEjjwN3DjijiQ3jn4hsTJCAlFAomVEFUvVNtD0zRtk0Eoiev4g8N87CZez8X7jp995v18ZoOvetVq9dU7mLVcrVar723Cta6Y+mA+NbtvK6XUsxZSUkoptQZfKqWUOrUGgChPASx2AFhKgWiH9Q3zjlhpA8Hg/TtAVwNEBwCzunTb8vJgH5DcAjgA4CIAKWcchF4dCAjKwPClbUB0geBAkq3/DkHSbwLcB0rakN3IYYZrICCYs14vpUD4yNhuBY+RMGgZL6IU4DorAOKz5ZdrABIEIOeBaGc1AeQTFjTQaLtUNNrSQOGongJcIdLA1TbAbYAEAfiUAXvIeRC7+JwGjwOA38vewwNaKYy6xtypgDiUAIPYYT6EGLjpXgFG5iyEBcknoIA9986ChkWT09BuXYHIBQEY0tiYR5Z8A4ZgyQFqQGrN0rTNKaVpGGmHETFctbS92NW9b0/ILZkjlW1rNP3fAugErpkiGHYBKtDd9pgKVBzPkMlLntwQQN1bo0IMQMc/NYHmGCYEfOjUgaTwrMhbGmi6uIIS0AVEGTh0mHuF/vTzQQYAnXGfa7neWAGigrhi4Cf7nAKjAswvQK9lKq2B6QJMAPArQHgGoFWAOYqB4el3uPSRBsS3vp2iGdM+wGoyPqcn12/HrLOF9XpayxlRUlzTv3PPb06oey8jkhuTesNLHW9M7J+nr9iHc+2JGH4+HwPRjcS3S9EKr9X++THXUgBfA99MwFtMOOuU4LzO/303pwbCwxfbYwwyG69w0ikymyMxafpymME4ZpTHtPz2D3t1INjbawEzHrOuVAcYKKXUcwY5Y4Y1ZkKeY6BJqO2MFGJqmXDrQszAHNI0utiZxFMHUoIsYwHwx4WzWxAtvXAfon3+7UKcjioQ7uczOQ+lh8EchI+siK8mXl8NXSOBgVX+MIsuWIZBYndioE8f6Lvy1oDhXQiczzUgpgHESMOuM62RXq5im7x+loFjle0ANVIgtkGH+rhEmg2NBhInZJ/D6Hsg1ib2aAbELgrELiJ26hDNAPOpOct0YdkE1LSimNVAumQL14t13xN9q+LSGX1ez/qmOd6xDWC4pk0960CSqZ773SoBf+2B+NPIdmsz0/Vtw9NrWccDm4wk88f7fstab9lGyCXZ+cww9po9zO6U0fE77p4xOuPTmB6bZfNfI5vG5om7UjtD+9EzV6bOMC3zDYQtfvZex+cp2gLgcD8oA7XUOxnte56LLpIV67pL7yjzx14RU6Te5fBjgGlfE1kBwrmnD0pD4OYml5YvbyUAr7kvYj5RSqlm6UXWlVKngAVl1mk/g8EcUHpoO2+kzfcTwLnE+fMFwGXneq55nkkcT3kK87kXzlo+y/Pudz7PF9yDBHjeX12fGgj/AyhNHg3KUIo+AAAAAElFTkSuQmCC';
@@ -187,7 +188,7 @@ const NAV_DEFS = {
   sistem: renderSistem
 };
 
-const S = { token: null, user: null, tabs: [], lokasiList: [], today: '', master: null, masterAt: 0, page: '', lokasiPilih: '', seq: 0 };
+const S = { token: null, user: null, tabs: [], lokasiList: [], today: '', masterVer: '', master: null, page: '', lokasiPilih: '', seq: 0 };
 
 // ------------------------------------------------------------- util
 function esc(s) {
@@ -329,24 +330,40 @@ async function api(action, params, opt) {
   return res;
 }
 
+// Data master disimpan di HP/laptop dan hanya diambil ulang kalau versinya di server berubah.
 async function getMaster(force) {
-  if (!force && S.master && Date.now() - S.masterAt < 60000) return S.master;
-  S.master = await api('master');
-  S.masterAt = Date.now();
-  return S.master;
+  if (!force && S.master && S.master.masterVer === S.masterVer && S.master.forUser === S.user.username) return S.master;
+  const m = await api('master');
+  m.forUser = S.user.username;
+  S.master = m;
+  if (m.masterVer) S.masterVer = m.masterVer;
+  store('yonai_master', m);
+  return m;
 }
+async function reloadMaster() {
+  const r = await api('refreshMaster');
+  S.masterVer = r.masterVer;
+  S.master = null;
+  const me = await api('me');
+  saveSession(me);
+  return getMaster(true);
+}
+function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* penuh / privat: abaikan */ } }
+function load(k) { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } }
+function warmUp() { try { fetch(API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: '{"action":"ping"}' }).catch(() => {}); } catch (e) { /* abaikan */ } }
 function itemOf(kode) { return ((S.master && S.master.items) || []).find((i) => i.kode === kode) || { kode: kode, nama: kode, satuan: '' }; }
 
 // ------------------------------------------------------------- login / shell
 function saveSession(res) {
   S.token = res.token || S.token;
-  S.user = res.user; S.tabs = res.tabs; S.lokasiList = res.lokasiList; S.today = res.today;
+  S.user = res.user; S.tabs = res.tabs; S.lokasiList = res.lokasiList; S.today = res.today; S.masterVer = res.masterVer || '';
   try { localStorage.setItem('yonai_token', S.token); } catch (e) { /* abaikan */ }
+  store('yonai_boot', { user: res.user, tabs: res.tabs, lokasiList: res.lokasiList, today: res.today, masterVer: res.masterVer });
 }
 
 function forceLogout(msg) {
   S.token = null; S.user = null; S.master = null;
-  try { localStorage.removeItem('yonai_token'); } catch (e) { /* abaikan */ }
+  try { ['yonai_token', 'yonai_boot', 'yonai_master'].forEach((k) => localStorage.removeItem(k)); } catch (e) { /* abaikan */ }
   $('#modalRoot').innerHTML = '';
   renderLogin(msg);
 }
@@ -361,6 +378,7 @@ function renderLogin(msg) {
     '<div id="loginMsg" class="form-msg">' + esc(msg || '') + '</div>' +
     '<button id="loginBtn" class="btn primary block" type="submit">Masuk</button>' +
     '</form></div>' + MOUNTAINS + '</div>';
+  warmUp(); // bangunkan server selagi user mengetik password
   $('#loginForm').addEventListener('submit', (e) => {
     e.preventDefault();
     const u = $('#loginUser').value.trim(), p = $('#loginPass').value;
@@ -480,7 +498,8 @@ async function renderBeranda(main, seq) {
   const u = S.user;
   let html = head('Halo, ' + u.nama.split(' ')[0], esc(u.roleLabel) + ' · ' + esc(u.lokasiNama) + ' · ' + fmtTgl(S.today));
   if (d.warnings && d.warnings.length) {
-    html += '<div class="notice warn"><b>Data master perlu dicek</b><ul>' + d.warnings.slice(0, 12).map((w) => '<li>' + esc(w) + '</li>').join('') + '</ul></div>';
+    html += '<div class="notice warn"><b>Data master perlu dicek</b><ul>' + d.warnings.slice(0, 12).map((w) => '<li>' + esc(w) + '</li>').join('') +
+      '</ul><button class="btn sm" id="mrBtn" style="margin-top:8px">Sudah diperbaiki, muat ulang</button></div>';
   }
   if (d.soHariIni === false && S.tabs.some((t) => t.tab === 'so_harian')) {
     html += '<div class="notice info row"><span>SO harian hari ini belum diisi.</span><span class="spacer"></span><button class="btn sm" data-go="so_harian">Isi sekarang</button></div>';
@@ -494,6 +513,10 @@ async function renderBeranda(main, seq) {
       : emptyRow(u.isOwner ? 5 : 4, 'Tidak ada batch yang mendekati kedaluwarsa.')) + '</tbody></table></div></div>';
   main.innerHTML = html;
   $$('[data-go]', main).forEach((b) => b.addEventListener('click', () => go(b.dataset.go)));
+  const mr = $('#mrBtn', main);
+  if (mr) mr.addEventListener('click', () => busy(mr, async () => {
+    try { await reloadMaster(); go('beranda'); } catch (err) { toast(err.message, 'bad'); }
+  }));
 }
 
 // ------------------------------------------------------------- Stok
@@ -564,9 +587,8 @@ async function renderSoHarian(main, seq, tanggalPilih) {
   const lok = lokasiPilihan();
   const tanggal = tanggalPilih || S.today;
   const kemarin = addDays(S.today, -1);
-  const [st, rk, ls] = await Promise.all([
-    api('stok', { lokasi: lok }), api('rekapHarian', { lokasi: lok, tanggal: tanggal }), api('soHarianList', { lokasi: lok, tanggal: tanggal })
-  ]);
+  const pg = await api('soHarianPage', { lokasi: lok, tanggal: tanggal });
+  const st = pg.stok, rk = pg.rekap, ls = pg.riwayat;
   if (!alive(seq)) return;
   const items = st.items.filter((i) => i.total > 0);
   main.innerHTML = head('SO harian', esc(st.lokasiNama) + ' · isi barang yang terpakai/terjual dan waste. Barang masuk tercatat otomatis.', lokasiSelectHtml()) +
@@ -623,7 +645,7 @@ async function renderSoHarian(main, seq, tanggalPilih) {
     const alasan = await promptBox('Batalkan ' + b.dataset.batal + '?', 'Alasan batal (stok akan dikembalikan)', 'Batalkan input');
     if (!alasan) return;
     try {
-      await api('soHarianBatal', { no: b.dataset.batal, alasan: alasan }, { write: true });
+      await api('soHarianBatal', { lokasi: lok, no: b.dataset.batal, alasan: alasan }, { write: true });
       toast('Input dibatalkan, stok dikembalikan.', 'ok');
       const s2 = ++S.seq; renderSoHarian(main, s2, tanggal).catch((e) => { if (alive(s2)) main.innerHTML = errBox(e.message); });
     } catch (err) { toast(err.message, 'bad'); }
@@ -632,7 +654,8 @@ async function renderSoHarian(main, seq, tanggalPilih) {
 
 // ------------------------------------------------------------- Kirim ke outlet (surat jalan)
 async function renderSjKirim(main, seq) {
-  const [m, st, ls] = await Promise.all([getMaster(), api('stok', { lokasi: (S.lokasiList.find((l) => l.tipe === 'CK') || {}).kode || 'CK' }), api('sjList', { arah: 'keluar' })]);
+  const [m, pg] = await Promise.all([getMaster(), api('sjKirimPage')]);
+  const st = pg.stok, ls = { list: pg.list };
   if (!alive(seq)) return;
   const outlets = m.lokasi.filter((l) => l.tipe === 'OUTLET');
   const stokOf = {};
@@ -908,8 +931,8 @@ async function renderVendor(main, seq) {
 
 // ------------------------------------------------------------- Produksi
 async function renderProduksi(main, seq) {
-  const ck = (S.lokasiList.find((l) => l.tipe === 'CK') || {}).kode || 'CK';
-  const [m, st, ls] = await Promise.all([getMaster(), api('stok', { lokasi: ck }), api('produksiList')]);
+  const [m, pg] = await Promise.all([getMaster(), api('produksiPage')]);
+  const st = pg.stok, ls = { list: pg.list };
   if (!alive(seq)) return;
   const harga = S.user.lihatHarga;
   const stokOf = {};
@@ -1014,7 +1037,7 @@ async function showProduksi(no) {
 
 // ------------------------------------------------------------- Stok awal
 async function renderStokAwal(main, seq) {
-  const [m, ls] = await Promise.all([getMaster(), api('stokAwalList')]);
+  const [m, ls] = await Promise.all([getMaster(), api('stokAwalList', { lokasi: lokasiPilihan() })]);
   if (!alive(seq)) return;
   const items = m.items.filter((i) => i.jenis !== 'NON_STOK');
   const blank = () => ({ item: '', qty: '', harga: '', kode_batch: '', tgl_exp: '' });
@@ -1069,7 +1092,11 @@ async function renderSistem(main, seq) {
     (m.warnings && m.warnings.length ? '<div class="notice warn"><b>Data master perlu dicek</b><ul>' + m.warnings.map((w) => '<li>' + esc(w) + '</li>').join('') + '</ul></div>' : '<div class="notice ok">Data master tidak ada masalah.</div>') +
     '<div class="card"><h2>Cek konsistensi stok</h2><p class="muted">Menghitung ulang saldo dari seluruh riwayat stok lalu membandingkannya dengan saldo yang tersimpan. Tidak mengubah data.</p>' +
     '<button class="btn primary" id="cekBtn">Cek sekarang</button><div id="cekOut" style="margin-top:12px"></div></div>' +
-    '<div class="card"><h2>Hak akses menu</h2><p class="muted">Diatur di sheet TAB_ACCESS (centang per role). Perubahan berlaku paling lama 1 menit. Backend tetap mengecek role untuk setiap aksi.</p></div>';
+    '<div class="card"><h2>Data master</h2><p class="muted">Perubahan di sheet LOKASI, USERS, ITEMS, VENDORS, RESEP, dan TAB_ACCESS terbaca otomatis setelah diedit (paling lama 10 menit). Tekan tombol ini kalau perubahan belum muncul.</p>' +
+    '<button class="btn" id="mrBtn">Muat ulang data master</button></div>';
+  $('#mrBtn', main).addEventListener('click', () => busy($('#mrBtn', main), async () => {
+    try { await reloadMaster(); toast('Data master dimuat ulang.', 'ok'); go('sistem'); } catch (err) { toast(err.message, 'bad'); }
+  }));
   $('#cekBtn', main).addEventListener('click', () => busy($('#cekBtn', main), async () => {
     const out = $('#cekOut', main);
     try {
@@ -1083,12 +1110,31 @@ async function renderSistem(main, seq) {
 }
 
 // ------------------------------------------------------------- start
+function todayWIB() { return new Date(Date.now() + 7 * 3600 * 1000).toISOString().slice(0, 10); }
+
 (async function start() {
   let t = null;
   try { t = localStorage.getItem('yonai_token'); } catch (e) { /* abaikan */ }
   if (!t) { renderLogin(''); return; }
   S.token = t;
+  const boot = load('yonai_boot');
+  if (boot && boot.user) {
+    // Tampilkan app langsung dari data terakhir, lalu cek sesi ke server di belakang layar.
+    S.user = boot.user; S.tabs = boot.tabs; S.lokasiList = boot.lokasiList; S.masterVer = boot.masterVer || '';
+    S.today = todayWIB();
+    const m = load('yonai_master');
+    if (m && m.forUser === boot.user.username) S.master = m;
+    renderShell();
+    try {
+      const me = await api('me');
+      const berubah = JSON.stringify([me.user, me.tabs, me.lokasiList]) !== JSON.stringify([S.user, S.tabs, S.lokasiList]);
+      saveSession(me);
+      if (berubah) renderShell();
+    } catch (err) { /* sesi habis: api() sudah mengarahkan ke login. Gangguan jaringan: tetap pakai data terakhir. */ }
+    return;
+  }
   $('#app').innerHTML = LOADING;
+  warmUp();
   try {
     const me = await api('me');
     saveSession(me);
